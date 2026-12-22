@@ -12,7 +12,7 @@ const LeafletMap = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="grid h-[600px] w-full place-items-center border border-ink bg-data sm:h-[680px]">
+      <div className="grid h-[600px] w-full place-items-center border border-data bg-data sm:h-[680px]">
         <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-slate">
           Loading map…
         </p>

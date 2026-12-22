@@ -56,7 +56,7 @@ export function CompoundCardV2({
 
   return (
     <div
-      className="group flex flex-col border border-data bg-paper transition hover:border-ink"
+      className="df-lift group flex flex-col overflow-hidden rounded-[18px] border border-data bg-paper"
       dir={isAr ? "rtl" : "ltr"}
     >
       <div className="relative">
@@ -75,7 +75,7 @@ export function CompoundCardV2({
             {badges.map((b) => (
               <span
                 key={b.key}
-                className={`px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.06em] border border-ink ${
+                className={`rounded-full px-2.5 py-1 text-[11px] font-bold border border-white/30 ${
                   b.tone === "highlight"
                     ? "bg-ink text-paper"
                     : "bg-paper text-ink"
@@ -90,26 +90,26 @@ export function CompoundCardV2({
 
       <Link
         href={localizedPath(`/compounds/${compound.slug}`, locale)}
-        className="flex flex-1 flex-col p-3"
+        className="flex flex-1 flex-col p-4"
       >
-        <p className="truncate text-[14px] font-bold uppercase tracking-[0.02em] text-ink">
+        <p className="truncate text-[18px] font-black tracking-[-0.02em] text-ink">
           {name}
         </p>
         {subtitle && (
-          <p className="truncate text-[10px] font-medium uppercase tracking-[0.07em] text-taupe">
+          <p className="mt-0.5 truncate text-[12px] text-slate">
             {subtitle}
           </p>
         )}
         <div className="mt-2 flex items-end justify-between gap-2 border-t border-data pt-2">
           <div>
-            <p className="text-[9px] font-bold uppercase tracking-[0.08em] text-slate">
+            <p className="text-[11px] font-semibold text-slate">
               {fromLabel}
             </p>
             <p className="text-[16px] font-extrabold tracking-tight text-ink">
               {formatPriceCompact(minPrice)}
             </p>
           </div>
-          <p className="text-right text-[10px] font-semibold uppercase tracking-[0.07em] text-slate">
+          <p className="text-end text-[12px] font-bold text-[#0B7A4B]">
             {availableLabel}
           </p>
         </div>

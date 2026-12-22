@@ -67,7 +67,7 @@ export function DeveloperLeadForm({
 
   if (status === "done") {
     return (
-      <div className="border border-ink bg-ink p-6 text-center">
+      <div className="border border-data bg-ink p-6 text-center">
         <p className="text-[16px] font-extrabold uppercase tracking-tight text-paper">
           {t("dev.formDone", locale)}
         </p>
@@ -97,7 +97,7 @@ export function DeveloperLeadForm({
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="w-full border border-ink bg-ink px-4 py-3.5 text-[12px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink disabled:opacity-50"
+        className="w-full border border-data bg-ink px-4 py-3.5 text-[12px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink disabled:opacity-50"
       >
         {status === "submitting"
           ? t("dev.formSending", locale)
@@ -108,7 +108,7 @@ export function DeveloperLeadForm({
           {error} — {isAr ? "حاول مرة أخرى" : "please try again"}.
         </p>
       )}
-      <p className="text-center text-[10px] uppercase tracking-[0.07em] text-taupe">
+      <p className="text-center text-[10px] uppercase tracking-[0.07em] text-slate">
         {t("lead.privacyNote", locale)}
       </p>
     </form>

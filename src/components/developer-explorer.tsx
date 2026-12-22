@@ -76,7 +76,7 @@ export function DeveloperExplorer({
   return (
     <section className="mt-10">
       {/* AI hook banner */}
-      <div className="flex flex-col items-start justify-between gap-3 border border-ink bg-ink p-4 text-paper sm:flex-row sm:items-center sm:p-5">
+      <div className="flex flex-col items-start justify-between gap-3 border border-data bg-ink p-4 text-paper sm:flex-row sm:items-center sm:p-5">
         <div>
           <p className="text-[16px] font-black uppercase tracking-tight sm:text-[20px]">
             {t("dev.tooMany", locale)}
@@ -137,7 +137,7 @@ export function DeveloperExplorer({
                 setTypeIdx(i);
                 setBedIdx(null);
               }}
-              className="group flex flex-col border border-ink bg-paper text-left transition hover:opacity-95"
+              className="group flex flex-col border border-data bg-paper text-left transition hover:opacity-95"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-ink">
                 {n.image ? (
@@ -184,7 +184,7 @@ export function DeveloperExplorer({
                 key={b.beds}
                 type="button"
                 onClick={() => setBedIdx(i)}
-                className="flex items-center justify-between border border-ink bg-paper p-3 text-left transition hover:bg-ink hover:text-paper"
+                className="flex items-center justify-between border border-data bg-paper p-3 text-left transition hover:bg-ink hover:text-paper"
               >
                 <div>
                   <p className="text-[14px] font-black uppercase tracking-tight">
@@ -194,7 +194,7 @@ export function DeveloperExplorer({
                     {fromMonthly(b.minMonthly, locale) ?? fromTotal(b.minPrice, locale) ?? ""}
                   </p>
                 </div>
-                <span className="text-[13px] font-black text-taupe">
+                <span className="text-[13px] font-black text-slate">
                   {formatNumber(b.count)}
                 </span>
               </button>
@@ -216,7 +216,7 @@ export function DeveloperExplorer({
             onBack={() => setBedIdx(null)}
             label={t("dev.chooseArea", locale)}
           />
-          <div className="mt-3 divide-y divide-data border border-ink">
+          <div className="mt-3 divide-y divide-data border border-data">
             {bed.areas.map((a) => {
               const href =
                 `${propsBase}&type=${encodeURIComponent(node.type)}` +
@@ -252,7 +252,7 @@ export function DeveloperExplorer({
                     </a>
                     <Link
                       href={href}
-                      className="border border-ink px-3 py-2 text-[10px] font-bold uppercase tracking-[0.06em] text-ink transition hover:bg-ink hover:text-paper"
+                      className="border border-data px-3 py-2 text-[10px] font-bold uppercase tracking-[0.06em] text-ink transition hover:bg-ink hover:text-paper"
                     >
                       {t("dev.viewUnits", locale)}
                     </Link>
@@ -326,7 +326,7 @@ function SelectionCta({
       </a>
       <a
         href={tel}
-        className="flex flex-1 items-center justify-center gap-2 border border-ink bg-paper px-4 py-3 text-[12px] font-bold uppercase tracking-[0.06em] text-ink transition hover:bg-ink hover:text-paper"
+        className="flex flex-1 items-center justify-center gap-2 border border-data bg-paper px-4 py-3 text-[12px] font-bold uppercase tracking-[0.06em] text-ink transition hover:bg-ink hover:text-paper"
       >
         <PhoneGlyph /> {t("dev.callAgent", locale)}
       </a>

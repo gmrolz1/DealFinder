@@ -18,16 +18,16 @@ export default async function AreaPage({
   const { results, total } = searchUnits({ area: String(area.nawy_id) });
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <nav className="text-[10px] font-semibold uppercase tracking-[0.08em] text-taupe">
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <nav className="text-[10px] font-semibold uppercase tracking-[0.08em] text-slate">
         <Link href="/areas" className="hover:text-ink">
           Areas
         </Link>
       </nav>
-      <h1 className="mt-2 text-[32px] font-extrabold uppercase tracking-tight text-ink sm:text-[44px]">
+      <h1 className="mt-2 text-[34px] font-black tracking-[-0.03em] text-ink sm:text-[48px]">
         {area.name}
       </h1>
-      <p className="mt-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-taupe">
+      <p className="mt-1.5 text-[15px] text-slate">
         {formatNumber(total)} homes · {compounds.length} compounds
       </p>
 

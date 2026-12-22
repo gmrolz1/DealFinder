@@ -97,7 +97,7 @@ export function SmartCTA({
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
         onBlur={() => setPaused(false)}
-        className="group block w-full border border-ink bg-ink text-paper text-left transition hover:bg-[#0a0a0a]"
+        className="group block w-full border border-data bg-ink text-paper text-left transition hover:bg-[#0a0a0a]"
         aria-label={`${displayName} · ${label} · ${ui.smartCtaTapReply}`}
         dir={isAr ? "rtl" : "ltr"}
       >

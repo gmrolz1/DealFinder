@@ -217,6 +217,12 @@ function store(): Store {
       ...u,
       slug: slugify(u.slug),
       image_url: UNIT_IMAGE_OVERRIDES[u.nawy_id] ?? u.image_url,
+      // The catalogue keeps the down payment as a percent of the price
+      // (5 = 5%). The site works in pounds, so it is turned into an amount here.
+      down_payment:
+        u.down_payment != null && u.down_payment > 0 && u.down_payment <= 100 && u.price
+          ? Math.round((u.price * u.down_payment) / 100)
+          : u.down_payment,
     }));
 
   const unitsByArea = new Map<number, number>();
@@ -423,6 +429,19 @@ export function getUnitsByCompound(compoundId: number): EnrichedUnit[] {
     .map(enrich);
 }
 
+/** Every served unit grouped by compound, in one pass (for project-level
+ * summaries such as the /design page). Raw rows — no enrich() cost. */
+export function getUnitsGroupedByCompound(): Map<number, Unit[]> {
+  const out = new Map<number, Unit[]>();
+  for (const u of store().units) {
+    if (u.compound_nawy_id == null) continue;
+    const arr = out.get(u.compound_nawy_id);
+    if (arr) arr.push(u);
+    else out.set(u.compound_nawy_id, [u]);
+  }
+  return out;
+}
+
 /** Official per-unit photos dropped into public/units/<nawy_id>/ — lets the
  * team replace a single listing's images with developer-supplied ones without
  * touching code or the dataset. Returns web paths, sorted by filename. */
@@ -439,6 +458,22 @@ export function getLocalUnitImages(nawyId: number): string[] {
   }
 }
 
+// Distinct unit pictures per compound, built once. Without it every card
+// walked the whole unit list to find its siblings.
+let _compoundImages: Map<number, string[]> | null = null;
+function compoundImages(): Map<number, string[]> {
+  if (_compoundImages) return _compoundImages;
+  const sets = new Map<number, Set<string>>();
+  for (const u of store().units) {
+    if (u.compound_nawy_id == null || !u.image_url) continue;
+    let set = sets.get(u.compound_nawy_id);
+    if (!set) sets.set(u.compound_nawy_id, (set = new Set()));
+    if (set.size < 12) set.add(u.image_url);
+  }
+  _compoundImages = new Map([...sets].map(([k, v]) => [k, [...v]]));
+  return _compoundImages;
+}
+
 /** Best-effort per-unit gallery: official local photos (public/units/<id>/)
  * fully replace the dataset images when present; otherwise the unit's own image
  * first, then a handful of other unit images from the same compound. */
@@ -447,14 +482,7 @@ export function getUnitGallery(unit: Unit, max = 8): string[] {
   if (local.length) return local.slice(0, max);
   const own = unit.image_url ? [unit.image_url] : [];
   if (!unit.compound_nawy_id) return own;
-  const siblings = store()
-    .units.filter(
-      (u) =>
-        u.compound_nawy_id === unit.compound_nawy_id &&
-        u.nawy_id !== unit.nawy_id &&
-        u.image_url
-    )
-    .map((u) => u.image_url as string);
+  const siblings = compoundImages().get(unit.compound_nawy_id) ?? [];
   return Array.from(new Set([...own, ...siblings])).slice(0, max);
 }
 

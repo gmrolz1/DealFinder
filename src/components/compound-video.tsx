@@ -15,7 +15,7 @@ export function CompoundVideo({
 }) {
   return (
     <section className="mt-7">
-      <h2 className="text-[11px] font-bold uppercase tracking-[0.1em] text-taupe">
+      <h2 className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate">
         {t("compound.video", locale)}
       </h2>
       <div className="mt-2 mx-auto aspect-[9/16] w-full max-w-[360px] overflow-hidden border border-data bg-data">

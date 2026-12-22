@@ -253,7 +253,7 @@ export function ChatSheet({
       dir={rtl ? "rtl" : "ltr"}
     >
       <div
-        className="flex h-[92vh] w-full max-w-md flex-col border border-ink bg-paper shadow-2xl sm:h-[640px]"
+        className="flex h-[92vh] w-full max-w-md flex-col border border-data bg-paper shadow-2xl sm:h-[640px]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* HEADER */}
@@ -318,7 +318,7 @@ export function ChatSheet({
           ))}
           {loading && <TypingIndicator locale={locale} />}
           {error && (
-            <div className="border border-ink bg-paper p-3 text-[11px] font-semibold uppercase tracking-[0.06em] text-ink">
+            <div className="border border-data bg-paper p-3 text-[11px] font-semibold uppercase tracking-[0.06em] text-ink">
               {ui.errorPrefix} {error}
             </div>
           )}
@@ -330,7 +330,7 @@ export function ChatSheet({
             href={handoffHref()}
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="mx-3 mb-2 grid place-items-center border border-ink bg-ink py-2.5 text-[12px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink"
+            className="mx-3 mb-2 grid place-items-center border border-data bg-ink py-2.5 text-[12px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink"
           >
             <span className="flex items-center gap-2">
               <WhatsAppIcon />
@@ -375,7 +375,7 @@ export function ChatSheet({
           <button
             type="submit"
             disabled={loading || draft.trim().length === 0}
-            className="border border-ink bg-ink px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink disabled:opacity-40 disabled:hover:bg-ink disabled:hover:text-paper"
+            className="border border-data bg-ink px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink disabled:opacity-40 disabled:hover:bg-ink disabled:hover:text-paper"
           >
             {ui.send}
           </button>
@@ -400,7 +400,7 @@ function MessageBubble({
   return (
     <div className={`flex gap-2 ${isUser ? "justify-end" : "justify-start"}`}>
       {!isUser && (
-        <div className="grid h-7 w-7 shrink-0 place-items-center border border-ink bg-ink text-[11px] font-black uppercase text-paper">
+        <div className="grid h-7 w-7 shrink-0 place-items-center border border-data bg-ink text-[11px] font-black uppercase text-paper">
           {aiInitialFor(locale)}
         </div>
       )}
@@ -421,7 +421,7 @@ function MessageBubble({
 function TypingIndicator({ locale }: { locale: Locale }) {
   return (
     <div className="flex items-center gap-2">
-      <div className="grid h-7 w-7 shrink-0 place-items-center border border-ink bg-ink text-[11px] font-black uppercase text-paper">
+      <div className="grid h-7 w-7 shrink-0 place-items-center border border-data bg-ink text-[11px] font-black uppercase text-paper">
         {aiInitialFor(locale)}
       </div>
       <div className="border border-data bg-paper px-3 py-2.5">

@@ -58,8 +58,8 @@ export default function ExplorePageAr() {
   return (
     <div className="bg-paper" dir="rtl">
       <header className="border-b border-data px-4 py-10 sm:px-6 sm:py-12">
-        <div className="mx-auto max-w-6xl">
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-taupe">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate">
             سوق العقارات في مصر
           </p>
           <h1 className="mt-3 text-[34px] font-black uppercase leading-[0.95] tracking-tight text-ink sm:text-[48px]">
@@ -73,7 +73,7 @@ export default function ExplorePageAr() {
         </div>
       </header>
 
-      <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+      <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
         <MapShell markers={markers} locale="ar" />
 
         <div className="mt-10 flex flex-wrap items-baseline justify-between gap-3 border-t border-data pt-6">

@@ -10,7 +10,9 @@ export function monthlyPayment(unit: EnrichedUnit): number | null {
   if (!unit.price || !unit.installment_years || unit.installment_years <= 0) {
     return null;
   }
-  return Math.round(unit.price / unit.installment_years / 12);
+  // What is left after the down payment, spread over the plan.
+  const rest = unit.price - Math.max(0, unit.down_payment ?? 0);
+  return rest > 0 ? Math.round(rest / unit.installment_years / 12) : null;
 }
 
 /** Down payment as a whole-number percentage of total price. */

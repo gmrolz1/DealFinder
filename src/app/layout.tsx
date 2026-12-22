@@ -7,9 +7,11 @@ import { SiteFooter } from "@/components/site-footer";
 import { MobileTabBar } from "@/components/mobile-tabbar";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { ConversionTracking } from "@/components/analytics/conversion-tracking";
+import { Preloader } from "@/components/design/preloader";
 import { HtmlLangSync } from "@/components/html-lang-sync";
 import { localeFromPath, isRtl } from "@/lib/i18n";
 import { isStandalonePath } from "@/lib/leads";
+import { getPopularAreas, getTopDevelopers } from "@/lib/data";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -36,9 +38,12 @@ export default async function RootLayout({
   const dir = isRtl(locale) ? "rtl" : "ltr";
   // Standalone (no DealFinder chrome): campaign landings + dashboard.
   const standalone = isStandalonePath(pathname);
+  // Footer link lists (the footer is a client component and cannot read the store).
+  const footAreas = standalone ? [] : getPopularAreas(5).map((a) => ({ name: a.name, nameAr: a.name_ar, slug: a.slug }));
+  const footDevs = standalone ? [] : getTopDevelopers(5).map((d) => ({ name: d.name, nameAr: d.name_ar, slug: d.slug }));
 
   return (
-    <html lang={locale} dir={dir} className={`${magnetik.variable} h-full`}>
+    <html lang={locale} dir={dir} suppressHydrationWarning className={`${magnetik.variable} h-full`}>
       <body className="flex min-h-full flex-col bg-paper text-ink">
         <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
         <ConversionTracking />
@@ -47,9 +52,16 @@ export default async function RootLayout({
           <main className="flex-1">{children}</main>
         ) : (
           <>
+            {/* Hide the preloader before paint when it already played this visit. */}
+            <script
+              dangerouslySetInnerHTML={{
+                __html: "try{if(sessionStorage.getItem('df_pre'))document.documentElement.dataset.pre='seen'}catch(e){}",
+              }}
+            />
+            <Preloader locale={locale} />
             <SiteHeader />
-            <main className="flex-1 pb-16 md:pb-0">{children}</main>
-            <SiteFooter />
+            <main className="flex-1 bg-[#F5F5F3] pb-16 md:pb-0">{children}</main>
+            <SiteFooter areas={footAreas} developers={footDevs} />
             <MobileTabBar />
           </>
         )}

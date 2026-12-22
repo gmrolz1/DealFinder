@@ -7,7 +7,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/54/high.webp",
   "min_price": 3009322,
   "compounds_count": 23,
-  "properties_count": 4857,
+  "properties_count": 5105,
   "established_year": 1959,
   "areas": [
    "New Cairo",
@@ -94,7 +94,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/16/high.webp",
   "min_price": 6842600,
   "compounds_count": 58,
-  "properties_count": 3813,
+  "properties_count": 3876,
   "established_year": 1997,
   "areas": [
    "October Gardens",
@@ -201,7 +201,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/87/high.webp",
   "min_price": 3182000,
   "compounds_count": 13,
-  "properties_count": 2431,
+  "properties_count": 2553,
   "established_year": 1975,
   "areas": [
    "6th settlement",
@@ -291,89 +291,6 @@
   "meta_description_ar": "استكشف 1,118 عقاراً من السعوديه المصريه للتعمير ضمن 9 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 74,
-  "name": "City Edge Developments",
-  "name_ar": "سيتي إيدج للتطوير العقاري",
-  "slug": "74-city-edge-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/74/high.webp",
-  "min_price": 3700256,
-  "compounds_count": 28,
-  "properties_count": 2057,
-  "established_year": 2017,
-  "areas": [
-   "New Capital City",
-   "Downtown Cairo",
-   "Al Alamein",
-   "New Cairo",
-   "El Sheikh Zayed"
-  ],
-  "areas_ar": [
-   "العاصمة الإدارية الجديدة",
-   "وسط القاهرة",
-   "العلمين",
-   "القاهرة الجديدة",
-   "الشيخ زايد"
-  ],
-  "about": "City Edge Developments is an Egyptian real estate developer, established in 2017. It currently has 2,099 properties for sale across 25 projects across New Capital City, Downtown Cairo, Al Alamein, New Cairo and 1 more areas on DealFinder. Prices start from EGP 4,107,000.",
-  "about_ar": "سيتي إيدج للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2017. تمتلك حالياً 2,099 عقاراً للبيع ضمن 25 مشاريع في العاصمة الإدارية الجديدة، وسط القاهرة، العلمين، القاهرة الجديدة و1 مناطق أخرى على DealFinder. تبدأ الأسعار من 4,107,000 جنيه.",
-  "faqs": [
-   {
-    "q": "When was City Edge Developments established?",
-    "a": "City Edge Developments was established in 2017 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "How many projects does City Edge Developments have on DealFinder?",
-    "a": "City Edge Developments has 25 projects listed on DealFinder with 2,099 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by City Edge Developments?",
-    "a": "Notable City Edge Developments projects on DealFinder include Mazarine, New Garden City, Il Latini City Edge."
-   },
-   {
-    "q": "Where does City Edge Developments build in Egypt?",
-    "a": "City Edge Developments develops projects in New Capital City, Downtown Cairo, Al Alamein, New Cairo, El Sheikh Zayed."
-   },
-   {
-    "q": "What is the price of City Edge Developments properties?",
-    "a": "City Edge Developments properties on DealFinder start from EGP 4,107,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a City Edge Developments property?",
-    "a": "Browse City Edge Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست سيتي إيدج للتطوير العقاري؟",
-    "a": "تأسست سيتي إيدج للتطوير العقاري عام 2017 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "كم عدد مشاريع سيتي إيدج للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك سيتي إيدج للتطوير العقاري 25 مشاريع مدرجة على DealFinder، مع 2,099 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع سيتي إيدج للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع سيتي إيدج للتطوير العقاري على DealFinder: Mazarine، New Garden City، Il Latini City Edge."
-   },
-   {
-    "q": "أين تطوّر سيتي إيدج للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر سيتي إيدج للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة، وسط القاهرة، العلمين، القاهرة الجديدة، الشيخ زايد."
-   },
-   {
-    "q": "ما هي أسعار عقارات سيتي إيدج للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات سيتي إيدج للتطوير العقاري على DealFinder من 4,107,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من سيتي إيدج للتطوير العقاري؟",
-    "a": "تصفح قوائم سيتي إيدج للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "City Edge Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "سيتي إيدج للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 2,099 properties from City Edge Developments across 25 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 2,099 عقاراً من سيتي إيدج للتطوير العقاري ضمن 25 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 33,
   "name": "Tatweer Misr",
   "name_ar": "تطوير مصر",
@@ -381,7 +298,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/33/high.webp",
   "min_price": 5265000,
   "compounds_count": 24,
-  "properties_count": 1799,
+  "properties_count": 2187,
   "established_year": null,
   "areas": [
    "Mostakbal City",
@@ -457,6 +374,89 @@
   "meta_description_ar": "استكشف 757 عقاراً من تطوير مصر ضمن 22 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 74,
+  "name": "City Edge Developments",
+  "name_ar": "سيتي إيدج للتطوير العقاري",
+  "slug": "74-city-edge-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/74/high.webp",
+  "min_price": 3700256,
+  "compounds_count": 29,
+  "properties_count": 2168,
+  "established_year": 2017,
+  "areas": [
+   "New Capital City",
+   "Downtown Cairo",
+   "Al Alamein",
+   "New Cairo",
+   "El Sheikh Zayed"
+  ],
+  "areas_ar": [
+   "العاصمة الإدارية الجديدة",
+   "وسط القاهرة",
+   "العلمين",
+   "القاهرة الجديدة",
+   "الشيخ زايد"
+  ],
+  "about": "City Edge Developments is an Egyptian real estate developer, established in 2017. It currently has 2,099 properties for sale across 25 projects across New Capital City, Downtown Cairo, Al Alamein, New Cairo and 1 more areas on DealFinder. Prices start from EGP 4,107,000.",
+  "about_ar": "سيتي إيدج للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2017. تمتلك حالياً 2,099 عقاراً للبيع ضمن 25 مشاريع في العاصمة الإدارية الجديدة، وسط القاهرة، العلمين، القاهرة الجديدة و1 مناطق أخرى على DealFinder. تبدأ الأسعار من 4,107,000 جنيه.",
+  "faqs": [
+   {
+    "q": "When was City Edge Developments established?",
+    "a": "City Edge Developments was established in 2017 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "How many projects does City Edge Developments have on DealFinder?",
+    "a": "City Edge Developments has 25 projects listed on DealFinder with 2,099 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by City Edge Developments?",
+    "a": "Notable City Edge Developments projects on DealFinder include Mazarine, New Garden City, Il Latini City Edge."
+   },
+   {
+    "q": "Where does City Edge Developments build in Egypt?",
+    "a": "City Edge Developments develops projects in New Capital City, Downtown Cairo, Al Alamein, New Cairo, El Sheikh Zayed."
+   },
+   {
+    "q": "What is the price of City Edge Developments properties?",
+    "a": "City Edge Developments properties on DealFinder start from EGP 4,107,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a City Edge Developments property?",
+    "a": "Browse City Edge Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست سيتي إيدج للتطوير العقاري؟",
+    "a": "تأسست سيتي إيدج للتطوير العقاري عام 2017 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "كم عدد مشاريع سيتي إيدج للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك سيتي إيدج للتطوير العقاري 25 مشاريع مدرجة على DealFinder، مع 2,099 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع سيتي إيدج للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع سيتي إيدج للتطوير العقاري على DealFinder: Mazarine، New Garden City، Il Latini City Edge."
+   },
+   {
+    "q": "أين تطوّر سيتي إيدج للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر سيتي إيدج للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة، وسط القاهرة، العلمين، القاهرة الجديدة، الشيخ زايد."
+   },
+   {
+    "q": "ما هي أسعار عقارات سيتي إيدج للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات سيتي إيدج للتطوير العقاري على DealFinder من 4,107,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من سيتي إيدج للتطوير العقاري؟",
+    "a": "تصفح قوائم سيتي إيدج للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "City Edge Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "سيتي إيدج للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 2,099 properties from City Edge Developments across 25 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 2,099 عقاراً من سيتي إيدج للتطوير العقاري ضمن 25 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 8,
   "name": "SODIC",
   "name_ar": "سوديك",
@@ -464,7 +464,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/8/high.webp",
   "min_price": 6700000,
   "compounds_count": 51,
-  "properties_count": 1623,
+  "properties_count": 1779,
   "established_year": 1996,
   "areas": [
    "Mostakbal City",
@@ -563,9 +563,9 @@
   "name_ar": "بيتر هوم",
   "slug": "122-better-home",
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/122/high.webp",
-  "min_price": 4379178.763733483,
+  "min_price": 3375000,
   "compounds_count": 19,
-  "properties_count": 1202,
+  "properties_count": 1205,
   "established_year": null,
   "areas": [
    "New Capital City",
@@ -641,101 +641,14 @@
   "meta_description_ar": "استكشف 326 عقاراً من بيتر هوم ضمن 17 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 401,
-  "name": "Centrada Developments",
-  "name_ar": "سنترادا للتطوير العقاري",
-  "slug": "401-centrada-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/401/high.webp",
-  "min_price": 1950000,
-  "compounds_count": 10,
-  "properties_count": 976,
-  "established_year": 2013,
-  "areas": [
-   "October Gardens",
-   "6th of October City",
-   "Northern Expansion"
-  ],
-  "areas_ar": [
-   "حدائق اكتوبر",
-   "مدينة السادس من أكتوبر",
-   "التوسعات الشمالية"
-  ],
-  "about": "Centrada Developments is an Egyptian real estate developer, established in 2013. It currently has 662 properties for sale across 9 projects across October Gardens, 6th of October City, Northern Expansion on DealFinder. Prices start from EGP 1,950,000.",
-  "about_ar": "سنترادا للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2013. تمتلك حالياً 662 عقاراً للبيع ضمن 9 مشاريع في حدائق اكتوبر، مدينة السادس من أكتوبر، التوسعات الشمالية على DealFinder. تبدأ الأسعار من 1,950,000 جنيه.",
-  "faqs": [
-   {
-    "q": "When was Centrada Developments established?",
-    "a": "Centrada Developments was established in 2013 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Who leads Centrada Developments?",
-    "a": "Centrada Developments is led by Omar Abdallah."
-   },
-   {
-    "q": "How many projects does Centrada Developments have on DealFinder?",
-    "a": "Centrada Developments has 9 projects listed on DealFinder with 662 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Centrada Developments?",
-    "a": "Notable Centrada Developments projects on DealFinder include Kite, C9, Kite Complex."
-   },
-   {
-    "q": "Where does Centrada Developments build in Egypt?",
-    "a": "Centrada Developments develops projects in October Gardens, 6th of October City, Northern Expansion."
-   },
-   {
-    "q": "What is the price of Centrada Developments properties?",
-    "a": "Centrada Developments properties on DealFinder start from EGP 1,950,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Centrada Developments property?",
-    "a": "Browse Centrada Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست سنترادا للتطوير العقاري؟",
-    "a": "تأسست سنترادا للتطوير العقاري عام 2013 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "من يقود شركة سنترادا للتطوير العقاري؟",
-    "a": "يقود شركة سنترادا للتطوير العقاري Omar Abdallah."
-   },
-   {
-    "q": "كم عدد مشاريع سنترادا للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك سنترادا للتطوير العقاري 9 مشاريع مدرجة على DealFinder، مع 662 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع سنترادا للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع سنترادا للتطوير العقاري على DealFinder: Kite، C9، Kite Complex."
-   },
-   {
-    "q": "أين تطوّر سنترادا للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر سنترادا للتطوير العقاري مشاريعها في حدائق اكتوبر، مدينة السادس من أكتوبر، التوسعات الشمالية."
-   },
-   {
-    "q": "ما هي أسعار عقارات سنترادا للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات سنترادا للتطوير العقاري على DealFinder من 1,950,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من سنترادا للتطوير العقاري؟",
-    "a": "تصفح قوائم سنترادا للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Centrada Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "سنترادا للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 662 properties from Centrada Developments across 9 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 662 عقاراً من سنترادا للتطوير العقاري ضمن 9 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 6,
   "name": "Mountain View",
   "name_ar": "ماونتن فيو",
   "slug": "6-mountain-view",
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/6/high.webp",
-  "min_price": 8681153,
+  "min_price": 7002846,
   "compounds_count": 49,
-  "properties_count": 943,
+  "properties_count": 1191,
   "established_year": null,
   "areas": [
    "New Zayed",
@@ -821,6 +734,93 @@
   "meta_description_ar": "استكشف 971 عقاراً من ماونتن فيو ضمن 43 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 401,
+  "name": "Centrada Developments",
+  "name_ar": "سنترادا للتطوير العقاري",
+  "slug": "401-centrada-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/401/high.webp",
+  "min_price": 1950000,
+  "compounds_count": 10,
+  "properties_count": 1009,
+  "established_year": 2013,
+  "areas": [
+   "October Gardens",
+   "6th of October City",
+   "Northern Expansion"
+  ],
+  "areas_ar": [
+   "حدائق اكتوبر",
+   "مدينة السادس من أكتوبر",
+   "التوسعات الشمالية"
+  ],
+  "about": "Centrada Developments is an Egyptian real estate developer, established in 2013. It currently has 662 properties for sale across 9 projects across October Gardens, 6th of October City, Northern Expansion on DealFinder. Prices start from EGP 1,950,000.",
+  "about_ar": "سنترادا للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2013. تمتلك حالياً 662 عقاراً للبيع ضمن 9 مشاريع في حدائق اكتوبر، مدينة السادس من أكتوبر، التوسعات الشمالية على DealFinder. تبدأ الأسعار من 1,950,000 جنيه.",
+  "faqs": [
+   {
+    "q": "When was Centrada Developments established?",
+    "a": "Centrada Developments was established in 2013 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Who leads Centrada Developments?",
+    "a": "Centrada Developments is led by Omar Abdallah."
+   },
+   {
+    "q": "How many projects does Centrada Developments have on DealFinder?",
+    "a": "Centrada Developments has 9 projects listed on DealFinder with 662 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Centrada Developments?",
+    "a": "Notable Centrada Developments projects on DealFinder include Kite, C9, Kite Complex."
+   },
+   {
+    "q": "Where does Centrada Developments build in Egypt?",
+    "a": "Centrada Developments develops projects in October Gardens, 6th of October City, Northern Expansion."
+   },
+   {
+    "q": "What is the price of Centrada Developments properties?",
+    "a": "Centrada Developments properties on DealFinder start from EGP 1,950,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Centrada Developments property?",
+    "a": "Browse Centrada Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست سنترادا للتطوير العقاري؟",
+    "a": "تأسست سنترادا للتطوير العقاري عام 2013 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "من يقود شركة سنترادا للتطوير العقاري؟",
+    "a": "يقود شركة سنترادا للتطوير العقاري Omar Abdallah."
+   },
+   {
+    "q": "كم عدد مشاريع سنترادا للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك سنترادا للتطوير العقاري 9 مشاريع مدرجة على DealFinder، مع 662 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع سنترادا للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع سنترادا للتطوير العقاري على DealFinder: Kite، C9، Kite Complex."
+   },
+   {
+    "q": "أين تطوّر سنترادا للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر سنترادا للتطوير العقاري مشاريعها في حدائق اكتوبر، مدينة السادس من أكتوبر، التوسعات الشمالية."
+   },
+   {
+    "q": "ما هي أسعار عقارات سنترادا للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات سنترادا للتطوير العقاري على DealFinder من 1,950,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من سنترادا للتطوير العقاري؟",
+    "a": "تصفح قوائم سنترادا للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Centrada Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "سنترادا للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 662 properties from Centrada Developments across 9 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 662 عقاراً من سنترادا للتطوير العقاري ضمن 9 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 15,
   "name": "Hyde Park",
   "name_ar": "هايد بارك",
@@ -828,7 +828,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/15/high.webp",
   "min_price": 6000000,
   "compounds_count": 24,
-  "properties_count": 785,
+  "properties_count": 913,
   "established_year": null,
   "areas": [
    "6th of October City",
@@ -909,7 +909,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/135/high.webp",
   "min_price": 2591084,
   "compounds_count": 9,
-  "properties_count": 757,
+  "properties_count": 771,
   "established_year": 2018,
   "areas": [
    "Ras El Hekma",
@@ -995,83 +995,73 @@
   "meta_description_ar": "استكشف 236 عقاراً من جيتس للتطوير العقاري ضمن 9 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 215,
-  "name": "Lasirena Group",
-  "name_ar": "لا سيرنا جروب",
-  "slug": "215-lasirena-group",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/215/high.webp",
-  "min_price": 1660000,
+  "nawy_id": 432,
+  "name": "Kayan Real Estate",
+  "name_ar": "شركة كيان للتطوير العقاري",
+  "slug": "432-kayan-real-estate",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/432/high.webp",
+  "min_price": 1270080,
   "compounds_count": 9,
-  "properties_count": 707,
+  "properties_count": 762,
   "established_year": null,
   "areas": [
-   "Ras Sudr",
-   "Al Dabaa",
-   "Ain Sokhna"
+   "October Gardens",
+   "6th of October City"
   ],
   "areas_ar": [
-   "راس سدر",
-   "الضبعة",
-   "العين السخنة"
+   "حدائق اكتوبر",
+   "مدينة السادس من أكتوبر"
   ],
-  "about": "Lasirena Group is an Egyptian real estate developer. It currently has 621 properties for sale across 6 projects across Ras Sudr, Al Dabaa, Ain Sokhna on DealFinder. Prices start from EGP 3,325,000.",
-  "about_ar": "لا سيرنا جروب هي شركة تطوير عقاري مصرية. تمتلك حالياً 621 عقاراً للبيع ضمن 6 مشاريع في راس سدر، الضبعة، العين السخنة على DealFinder. تبدأ الأسعار من 3,325,000 جنيه.",
+  "about": "Kayan Real Estate is an Egyptian real estate developer. It currently has 10 properties for sale across 3 projects across October Gardens, 6th of October City on DealFinder. Prices start from EGP 2,136,660.",
+  "about_ar": "شركة كيان للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 10 عقاراً للبيع ضمن 3 مشاريع في حدائق اكتوبر، مدينة السادس من أكتوبر على DealFinder. تبدأ الأسعار من 2,136,660 جنيه.",
   "faqs": [
    {
-    "q": "Who leads Lasirena Group?",
-    "a": "Lasirena Group is led by Eng. Ahmed Omar."
+    "q": "How many projects does Kayan Real Estate have on DealFinder?",
+    "a": "Kayan Real Estate has 3 projects listed on DealFinder with 10 available properties for sale."
    },
    {
-    "q": "How many projects does Lasirena Group have on DealFinder?",
-    "a": "Lasirena Group has 6 projects listed on DealFinder with 621 available properties for sale."
+    "q": "What are the main projects by Kayan Real Estate?",
+    "a": "Notable Kayan Real Estate projects on DealFinder include Vida Residence, Aqmar."
    },
    {
-    "q": "What are the main projects by Lasirena Group?",
-    "a": "Notable Lasirena Group projects on DealFinder include Cape Bay Blumar Lasirena, Lasirena Bay, Lasirena North Coast."
+    "q": "Where does Kayan Real Estate build in Egypt?",
+    "a": "Kayan Real Estate develops projects in October Gardens, 6th of October City."
    },
    {
-    "q": "Where does Lasirena Group build in Egypt?",
-    "a": "Lasirena Group develops projects in Ras Sudr, Al Dabaa, Ain Sokhna."
+    "q": "What is the price of Kayan Real Estate properties?",
+    "a": "Kayan Real Estate properties on DealFinder start from EGP 2,136,660. Prices vary by project, unit type and payment plan."
    },
    {
-    "q": "What is the price of Lasirena Group properties?",
-    "a": "Lasirena Group properties on DealFinder start from EGP 3,325,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Lasirena Group property?",
-    "a": "Browse Lasirena Group's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+    "q": "How can I buy a Kayan Real Estate property?",
+    "a": "Browse Kayan Real Estate's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
    }
   ],
   "faqs_ar": [
    {
-    "q": "من يقود شركة لا سيرنا جروب؟",
-    "a": "يقود شركة لا سيرنا جروب Eng. Ahmed Omar."
+    "q": "كم عدد مشاريع شركة كيان للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك شركة كيان للتطوير العقاري 3 مشاريع مدرجة على DealFinder، مع 10 عقاراً متاحاً للبيع."
    },
    {
-    "q": "كم عدد مشاريع لا سيرنا جروب على DealFinder؟",
-    "a": "تمتلك لا سيرنا جروب 6 مشاريع مدرجة على DealFinder، مع 621 عقاراً متاحاً للبيع."
+    "q": "ما هي أبرز مشاريع شركة كيان للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع شركة كيان للتطوير العقاري على DealFinder: Vida Residence، Aqmar."
    },
    {
-    "q": "ما هي أبرز مشاريع لا سيرنا جروب؟",
-    "a": "تشمل أبرز مشاريع لا سيرنا جروب على DealFinder: Cape Bay Blumar Lasirena، Lasirena Bay، Lasirena North Coast."
+    "q": "أين تطوّر شركة كيان للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر شركة كيان للتطوير العقاري مشاريعها في حدائق اكتوبر، مدينة السادس من أكتوبر."
    },
    {
-    "q": "أين تطوّر لا سيرنا جروب مشاريعها في مصر؟",
-    "a": "تطوّر لا سيرنا جروب مشاريعها في راس سدر، الضبعة، العين السخنة."
+    "q": "ما هي أسعار عقارات شركة كيان للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات شركة كيان للتطوير العقاري على DealFinder من 2,136,660 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
    },
    {
-    "q": "ما هي أسعار عقارات لا سيرنا جروب؟",
-    "a": "تبدأ أسعار عقارات لا سيرنا جروب على DealFinder من 3,325,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من لا سيرنا جروب؟",
-    "a": "تصفح قوائم لا سيرنا جروب على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+    "q": "كيف يمكنني شراء عقار من شركة كيان للتطوير العقاري؟",
+    "a": "تصفح قوائم شركة كيان للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
    }
   ],
-  "meta_title": "Lasirena Group — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "لا سيرنا جروب — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 621 properties from Lasirena Group across 6 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 621 عقاراً من لا سيرنا جروب ضمن 6 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+  "meta_title": "Kayan Real Estate — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "شركة كيان للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 10 properties from Kayan Real Estate across 3 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 10 عقاراً من شركة كيان للتطوير العقاري ضمن 3 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 250,
@@ -1079,9 +1069,9 @@
   "name_ar": "الاسكان و التعمير العقاري",
   "slug": "250-housing-and-development-properties-hdp",
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/250/high.webp",
-  "min_price": 3713012,
+  "min_price": 1456565,
   "compounds_count": 15,
-  "properties_count": 652,
+  "properties_count": 735,
   "established_year": 2022,
   "areas": [
    "6th of October City",
@@ -1173,6 +1163,85 @@
   "meta_description_ar": "استكشف 793 عقاراً من الاسكان و التعمير العقاري ضمن 13 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 215,
+  "name": "Lasirena Group",
+  "name_ar": "لا سيرنا جروب",
+  "slug": "215-lasirena-group",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/215/high.webp",
+  "min_price": 1660000,
+  "compounds_count": 9,
+  "properties_count": 707,
+  "established_year": null,
+  "areas": [
+   "Ras Sudr",
+   "Al Dabaa",
+   "Ain Sokhna"
+  ],
+  "areas_ar": [
+   "راس سدر",
+   "الضبعة",
+   "العين السخنة"
+  ],
+  "about": "Lasirena Group is an Egyptian real estate developer. It currently has 621 properties for sale across 6 projects across Ras Sudr, Al Dabaa, Ain Sokhna on DealFinder. Prices start from EGP 3,325,000.",
+  "about_ar": "لا سيرنا جروب هي شركة تطوير عقاري مصرية. تمتلك حالياً 621 عقاراً للبيع ضمن 6 مشاريع في راس سدر، الضبعة، العين السخنة على DealFinder. تبدأ الأسعار من 3,325,000 جنيه.",
+  "faqs": [
+   {
+    "q": "Who leads Lasirena Group?",
+    "a": "Lasirena Group is led by Eng. Ahmed Omar."
+   },
+   {
+    "q": "How many projects does Lasirena Group have on DealFinder?",
+    "a": "Lasirena Group has 6 projects listed on DealFinder with 621 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Lasirena Group?",
+    "a": "Notable Lasirena Group projects on DealFinder include Cape Bay Blumar Lasirena, Lasirena Bay, Lasirena North Coast."
+   },
+   {
+    "q": "Where does Lasirena Group build in Egypt?",
+    "a": "Lasirena Group develops projects in Ras Sudr, Al Dabaa, Ain Sokhna."
+   },
+   {
+    "q": "What is the price of Lasirena Group properties?",
+    "a": "Lasirena Group properties on DealFinder start from EGP 3,325,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Lasirena Group property?",
+    "a": "Browse Lasirena Group's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "من يقود شركة لا سيرنا جروب؟",
+    "a": "يقود شركة لا سيرنا جروب Eng. Ahmed Omar."
+   },
+   {
+    "q": "كم عدد مشاريع لا سيرنا جروب على DealFinder؟",
+    "a": "تمتلك لا سيرنا جروب 6 مشاريع مدرجة على DealFinder، مع 621 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع لا سيرنا جروب؟",
+    "a": "تشمل أبرز مشاريع لا سيرنا جروب على DealFinder: Cape Bay Blumar Lasirena، Lasirena Bay، Lasirena North Coast."
+   },
+   {
+    "q": "أين تطوّر لا سيرنا جروب مشاريعها في مصر؟",
+    "a": "تطوّر لا سيرنا جروب مشاريعها في راس سدر، الضبعة، العين السخنة."
+   },
+   {
+    "q": "ما هي أسعار عقارات لا سيرنا جروب؟",
+    "a": "تبدأ أسعار عقارات لا سيرنا جروب على DealFinder من 3,325,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من لا سيرنا جروب؟",
+    "a": "تصفح قوائم لا سيرنا جروب على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Lasirena Group — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "لا سيرنا جروب — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 621 properties from Lasirena Group across 6 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 621 عقاراً من لا سيرنا جروب ضمن 6 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 138,
   "name": "Taj Misr Developments",
   "name_ar": "تاج مصر للتطوير العقاري",
@@ -1180,7 +1249,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/138/high.webp",
   "min_price": 2718500,
   "compounds_count": 16,
-  "properties_count": 621,
+  "properties_count": 695,
   "established_year": 2006,
   "areas": [
    "New Capital City",
@@ -1313,6 +1382,89 @@
   "meta_description_ar": "صفحة بدر الدين للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
  },
  {
+  "nawy_id": 120,
+  "name": "Sorouh Developments",
+  "name_ar": "صروح للتطوير العقاري",
+  "slug": "120-sorouh-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/120/high.webp",
+  "min_price": 3060000,
+  "compounds_count": 4,
+  "properties_count": 591,
+  "established_year": 2018,
+  "areas": [
+   "New Capital City"
+  ],
+  "areas_ar": [
+   "العاصمة الإدارية الجديدة"
+  ],
+  "about": "Sorouh Developments is an Egyptian real estate developer, established in 2018. It currently has 570 properties for sale across 4 projects in New Capital City on DealFinder. Prices start from EGP 3,060,000.",
+  "about_ar": "صروح للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2018. تمتلك حالياً 570 عقاراً للبيع ضمن 4 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 3,060,000 جنيه.",
+  "faqs": [
+   {
+    "q": "When was Sorouh Developments established?",
+    "a": "Sorouh Developments was established in 2018 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Who leads Sorouh Developments?",
+    "a": "Sorouh Developments is led by Eng. Walaa Elmy."
+   },
+   {
+    "q": "How many projects does Sorouh Developments have on DealFinder?",
+    "a": "Sorouh Developments has 4 projects listed on DealFinder with 570 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Sorouh Developments?",
+    "a": "Notable Sorouh Developments projects on DealFinder include Entrada, Entrada Avenue, Rosevil."
+   },
+   {
+    "q": "Where does Sorouh Developments build in Egypt?",
+    "a": "Sorouh Developments develops projects in New Capital City."
+   },
+   {
+    "q": "What is the price of Sorouh Developments properties?",
+    "a": "Sorouh Developments properties on DealFinder start from EGP 3,060,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Sorouh Developments property?",
+    "a": "Browse Sorouh Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست صروح للتطوير العقاري؟",
+    "a": "تأسست صروح للتطوير العقاري عام 2018 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "من يقود شركة صروح للتطوير العقاري؟",
+    "a": "يقود شركة صروح للتطوير العقاري المهندس ولاء العلمي.."
+   },
+   {
+    "q": "كم عدد مشاريع صروح للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك صروح للتطوير العقاري 4 مشاريع مدرجة على DealFinder، مع 570 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع صروح للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع صروح للتطوير العقاري على DealFinder: Entrada، Entrada Avenue، Rosevil."
+   },
+   {
+    "q": "أين تطوّر صروح للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر صروح للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
+   },
+   {
+    "q": "ما هي أسعار عقارات صروح للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات صروح للتطوير العقاري على DealFinder من 3,060,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من صروح للتطوير العقاري؟",
+    "a": "تصفح قوائم صروح للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Sorouh Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "صروح للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 570 properties from Sorouh Developments across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 570 عقاراً من صروح للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 191,
   "name": "Al Ahly Sabbour Developments",
   "name_ar": "الأهلي صبور للتطوير العقاري",
@@ -1320,7 +1472,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/191/high.webp",
   "min_price": 4652000,
   "compounds_count": 20,
-  "properties_count": 583,
+  "properties_count": 587,
   "established_year": 1994,
   "areas": [
    "Ras El Hekma",
@@ -1404,87 +1556,93 @@
   "meta_description_ar": "استكشف 538 عقاراً من الأهلي صبور للتطوير العقاري ضمن 20 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 120,
-  "name": "Sorouh Developments",
-  "name_ar": "صروح للتطوير العقاري",
-  "slug": "120-sorouh-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/120/high.webp",
-  "min_price": 3060000,
-  "compounds_count": 4,
-  "properties_count": 581,
-  "established_year": 2018,
+  "nawy_id": 65,
+  "name": "Marakez",
+  "name_ar": "مراكز للتطوير العقاري",
+  "slug": "65-marakez",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/65/high.webp",
+  "min_price": 8464000,
+  "compounds_count": 19,
+  "properties_count": 586,
+  "established_year": 2015,
   "areas": [
-   "New Capital City"
+   "6th settlement",
+   "Ras El Hekma",
+   "South New Cairo",
+   "6th of October City"
   ],
   "areas_ar": [
-   "العاصمة الإدارية الجديدة"
+   "التجمع السادس",
+   "رأس الحكمة",
+   "جنوب القاهرة الجديدة",
+   "مدينة السادس من أكتوبر"
   ],
-  "about": "Sorouh Developments is an Egyptian real estate developer, established in 2018. It currently has 570 properties for sale across 4 projects in New Capital City on DealFinder. Prices start from EGP 3,060,000.",
-  "about_ar": "صروح للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2018. تمتلك حالياً 570 عقاراً للبيع ضمن 4 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 3,060,000 جنيه.",
+  "about": "Marakez is an Egyptian real estate developer, established in 2015. It currently has 220 properties for sale across 18 projects across 6th settlement, Ras El Hekma, South New Cairo, 6th of October City on DealFinder. Prices start from EGP 8,464,000.",
+  "about_ar": "مراكز للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2015. تمتلك حالياً 220 عقاراً للبيع ضمن 18 مشاريع في التجمع السادس، رأس الحكمة، جنوب القاهرة الجديدة، مدينة السادس من أكتوبر على DealFinder. تبدأ الأسعار من 8,464,000 جنيه.",
   "faqs": [
    {
-    "q": "When was Sorouh Developments established?",
-    "a": "Sorouh Developments was established in 2018 and is an Egyptian real estate developer."
+    "q": "When was Marakez established?",
+    "a": "Marakez was established in 2015 and is an Egyptian real estate developer."
    },
    {
-    "q": "Who leads Sorouh Developments?",
-    "a": "Sorouh Developments is led by Eng. Walaa Elmy."
+    "q": "Who leads Marakez?",
+    "a": "Marakez is led by Al-Hokair Group."
    },
    {
-    "q": "How many projects does Sorouh Developments have on DealFinder?",
-    "a": "Sorouh Developments has 4 projects listed on DealFinder with 570 available properties for sale."
+    "q": "How many projects does Marakez have on DealFinder?",
+    "a": "Marakez has 18 projects listed on DealFinder with 220 available properties for sale."
    },
    {
-    "q": "What are the main projects by Sorouh Developments?",
-    "a": "Notable Sorouh Developments projects on DealFinder include Entrada, Entrada Avenue, Rosevil."
+    "q": "What are the main projects by Marakez?",
+    "a": "Notable Marakez projects on DealFinder include Crescent Walk - Central Parcel, Crescent Walk South, R2-The Town."
    },
    {
-    "q": "Where does Sorouh Developments build in Egypt?",
-    "a": "Sorouh Developments develops projects in New Capital City."
+    "q": "Where does Marakez build in Egypt?",
+    "a": "Marakez develops projects in 6th settlement, Ras El Hekma, South New Cairo, 6th of October City."
    },
    {
-    "q": "What is the price of Sorouh Developments properties?",
-    "a": "Sorouh Developments properties on DealFinder start from EGP 3,060,000. Prices vary by project, unit type and payment plan."
+    "q": "What is the price of Marakez properties?",
+    "a": "Marakez properties on DealFinder start from EGP 8,464,000. Prices vary by project, unit type and payment plan."
    },
    {
-    "q": "How can I buy a Sorouh Developments property?",
-    "a": "Browse Sorouh Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+    "q": "How can I buy a Marakez property?",
+    "a": "Browse Marakez's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
    }
   ],
   "faqs_ar": [
    {
-    "q": "متى تأسست صروح للتطوير العقاري؟",
-    "a": "تأسست صروح للتطوير العقاري عام 2018 وهي شركة تطوير عقاري مصرية."
+    "q": "متى تأسست مراكز للتطوير العقاري؟",
+    "a": "تأسست مراكز للتطوير العقاري عام 2015 وهي شركة تطوير عقاري مصرية."
    },
    {
-    "q": "من يقود شركة صروح للتطوير العقاري؟",
-    "a": "يقود شركة صروح للتطوير العقاري المهندس ولاء العلمي.."
+    "q": "من يقود شركة مراكز للتطوير العقاري؟",
+    "a": "يقود شركة مراكز للتطوير العقاري فواز الحكير هو مالك شركة مراكز العقارية.."
    },
    {
-    "q": "كم عدد مشاريع صروح للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك صروح للتطوير العقاري 4 مشاريع مدرجة على DealFinder، مع 570 عقاراً متاحاً للبيع."
+    "q": "كم عدد مشاريع مراكز للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك مراكز للتطوير العقاري 18 مشاريع مدرجة على DealFinder، مع 220 عقاراً متاحاً للبيع."
    },
    {
-    "q": "ما هي أبرز مشاريع صروح للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع صروح للتطوير العقاري على DealFinder: Entrada، Entrada Avenue، Rosevil."
+    "q": "ما هي أبرز مشاريع مراكز للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع مراكز للتطوير العقاري على DealFinder: Crescent Walk - Central Parcel، Crescent Walk South، R2-The Town."
    },
    {
-    "q": "أين تطوّر صروح للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر صروح للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
+    "q": "أين تطوّر مراكز للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر مراكز للتطوير العقاري مشاريعها في التجمع السادس، رأس الحكمة، جنوب القاهرة الجديدة، مدينة السادس من أكتوبر."
    },
    {
-    "q": "ما هي أسعار عقارات صروح للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات صروح للتطوير العقاري على DealFinder من 3,060,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+    "q": "ما هي أسعار عقارات مراكز للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات مراكز للتطوير العقاري على DealFinder من 8,464,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
    },
    {
-    "q": "كيف يمكنني شراء عقار من صروح للتطوير العقاري؟",
-    "a": "تصفح قوائم صروح للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+    "q": "كيف يمكنني شراء عقار من مراكز للتطوير العقاري؟",
+    "a": "تصفح قوائم مراكز للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
    }
   ],
-  "meta_title": "Sorouh Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "صروح للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 570 properties from Sorouh Developments across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 570 عقاراً من صروح للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+  "meta_title": "Marakez — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "مراكز للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 220 properties from Marakez across 18 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 220 عقاراً من مراكز للتطوير العقاري ضمن 18 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 35,
@@ -1669,75 +1827,6 @@
   "meta_title_ar": "روك للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 355 properties from Rock developments across 6 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 355 عقاراً من روك للتطوير العقاري ضمن 6 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
-  "nawy_id": 432,
-  "name": "Kayan Real Estate",
-  "name_ar": "شركة كيان للتطوير العقاري",
-  "slug": "432-kayan-real-estate",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/432/high.webp",
-  "min_price": 1852200,
-  "compounds_count": 9,
-  "properties_count": 535,
-  "established_year": null,
-  "areas": [
-   "October Gardens",
-   "6th of October City"
-  ],
-  "areas_ar": [
-   "حدائق اكتوبر",
-   "مدينة السادس من أكتوبر"
-  ],
-  "about": "Kayan Real Estate is an Egyptian real estate developer. It currently has 10 properties for sale across 3 projects across October Gardens, 6th of October City on DealFinder. Prices start from EGP 2,136,660.",
-  "about_ar": "شركة كيان للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 10 عقاراً للبيع ضمن 3 مشاريع في حدائق اكتوبر، مدينة السادس من أكتوبر على DealFinder. تبدأ الأسعار من 2,136,660 جنيه.",
-  "faqs": [
-   {
-    "q": "How many projects does Kayan Real Estate have on DealFinder?",
-    "a": "Kayan Real Estate has 3 projects listed on DealFinder with 10 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Kayan Real Estate?",
-    "a": "Notable Kayan Real Estate projects on DealFinder include Vida Residence, Aqmar."
-   },
-   {
-    "q": "Where does Kayan Real Estate build in Egypt?",
-    "a": "Kayan Real Estate develops projects in October Gardens, 6th of October City."
-   },
-   {
-    "q": "What is the price of Kayan Real Estate properties?",
-    "a": "Kayan Real Estate properties on DealFinder start from EGP 2,136,660. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Kayan Real Estate property?",
-    "a": "Browse Kayan Real Estate's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "كم عدد مشاريع شركة كيان للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك شركة كيان للتطوير العقاري 3 مشاريع مدرجة على DealFinder، مع 10 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع شركة كيان للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع شركة كيان للتطوير العقاري على DealFinder: Vida Residence، Aqmar."
-   },
-   {
-    "q": "أين تطوّر شركة كيان للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر شركة كيان للتطوير العقاري مشاريعها في حدائق اكتوبر، مدينة السادس من أكتوبر."
-   },
-   {
-    "q": "ما هي أسعار عقارات شركة كيان للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات شركة كيان للتطوير العقاري على DealFinder من 2,136,660 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من شركة كيان للتطوير العقاري؟",
-    "a": "تصفح قوائم شركة كيان للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Kayan Real Estate — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "شركة كيان للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 10 properties from Kayan Real Estate across 3 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 10 عقاراً من شركة كيان للتطوير العقاري ضمن 3 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 121,
@@ -2248,95 +2337,6 @@
   "meta_description_ar": "استكشف 317 عقاراً من انرشيا مصر ضمن 13 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 65,
-  "name": "Marakez",
-  "name_ar": "مراكز للتطوير العقاري",
-  "slug": "65-marakez",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/65/high.webp",
-  "min_price": 8464000,
-  "compounds_count": 19,
-  "properties_count": 350,
-  "established_year": 2015,
-  "areas": [
-   "6th settlement",
-   "Ras El Hekma",
-   "South New Cairo",
-   "6th of October City"
-  ],
-  "areas_ar": [
-   "التجمع السادس",
-   "رأس الحكمة",
-   "جنوب القاهرة الجديدة",
-   "مدينة السادس من أكتوبر"
-  ],
-  "about": "Marakez is an Egyptian real estate developer, established in 2015. It currently has 220 properties for sale across 18 projects across 6th settlement, Ras El Hekma, South New Cairo, 6th of October City on DealFinder. Prices start from EGP 8,464,000.",
-  "about_ar": "مراكز للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2015. تمتلك حالياً 220 عقاراً للبيع ضمن 18 مشاريع في التجمع السادس، رأس الحكمة، جنوب القاهرة الجديدة، مدينة السادس من أكتوبر على DealFinder. تبدأ الأسعار من 8,464,000 جنيه.",
-  "faqs": [
-   {
-    "q": "When was Marakez established?",
-    "a": "Marakez was established in 2015 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Who leads Marakez?",
-    "a": "Marakez is led by Al-Hokair Group."
-   },
-   {
-    "q": "How many projects does Marakez have on DealFinder?",
-    "a": "Marakez has 18 projects listed on DealFinder with 220 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Marakez?",
-    "a": "Notable Marakez projects on DealFinder include Crescent Walk - Central Parcel, Crescent Walk South, R2-The Town."
-   },
-   {
-    "q": "Where does Marakez build in Egypt?",
-    "a": "Marakez develops projects in 6th settlement, Ras El Hekma, South New Cairo, 6th of October City."
-   },
-   {
-    "q": "What is the price of Marakez properties?",
-    "a": "Marakez properties on DealFinder start from EGP 8,464,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Marakez property?",
-    "a": "Browse Marakez's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست مراكز للتطوير العقاري؟",
-    "a": "تأسست مراكز للتطوير العقاري عام 2015 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "من يقود شركة مراكز للتطوير العقاري؟",
-    "a": "يقود شركة مراكز للتطوير العقاري فواز الحكير هو مالك شركة مراكز العقارية.."
-   },
-   {
-    "q": "كم عدد مشاريع مراكز للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك مراكز للتطوير العقاري 18 مشاريع مدرجة على DealFinder، مع 220 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع مراكز للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع مراكز للتطوير العقاري على DealFinder: Crescent Walk - Central Parcel، Crescent Walk South، R2-The Town."
-   },
-   {
-    "q": "أين تطوّر مراكز للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر مراكز للتطوير العقاري مشاريعها في التجمع السادس، رأس الحكمة، جنوب القاهرة الجديدة، مدينة السادس من أكتوبر."
-   },
-   {
-    "q": "ما هي أسعار عقارات مراكز للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات مراكز للتطوير العقاري على DealFinder من 8,464,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من مراكز للتطوير العقاري؟",
-    "a": "تصفح قوائم مراكز للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Marakez — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "مراكز للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 220 properties from Marakez across 18 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 220 عقاراً من مراكز للتطوير العقاري ضمن 18 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 222,
   "name": "Emaar Rezk Group Developments",
   "name_ar": "اعمار رزق جروب للتطوير العقاري",
@@ -2344,7 +2344,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/222/high.webp",
   "min_price": 3922864,
   "compounds_count": 4,
-  "properties_count": 324,
+  "properties_count": 336,
   "established_year": 2012,
   "areas": [
    "New Capital City",
@@ -2513,6 +2513,89 @@
   "meta_description_ar": "استكشف 176 عقاراً من الكارمه للتطوير العقاري ضمن 9 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 224,
+  "name": "Akam Alrajhi Developments",
+  "name_ar": "اكام الراجحي للتطوير العقاري",
+  "slug": "224-akam-alrajhi-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/224/high.webp",
+  "min_price": 9262500,
+  "compounds_count": 7,
+  "properties_count": 298,
+  "established_year": 2022,
+  "areas": [
+   "Al Dabaa"
+  ],
+  "areas_ar": [
+   "الضبعة"
+  ],
+  "about": "Akam Alrajhi Developments is an Egyptian real estate developer, established in 2022. It currently has 39 properties for sale across 6 projects in Al Dabaa on DealFinder. Prices start from EGP 10,750,000.",
+  "about_ar": "اكام الراجحي للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2022. تمتلك حالياً 39 عقاراً للبيع ضمن 6 مشاريع في الضبعة على DealFinder. تبدأ الأسعار من 10,750,000 جنيه.",
+  "faqs": [
+   {
+    "q": "When was Akam Alrajhi Developments established?",
+    "a": "Akam Alrajhi Developments was established in 2022 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Who leads Akam Alrajhi Developments?",
+    "a": "Akam Alrajhi Developments is led by Edrees Mohamed."
+   },
+   {
+    "q": "How many projects does Akam Alrajhi Developments have on DealFinder?",
+    "a": "Akam Alrajhi Developments has 6 projects listed on DealFinder with 39 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Akam Alrajhi Developments?",
+    "a": "Notable Akam Alrajhi Developments projects on DealFinder include Jay - DOSE, Sway Beyond- DOSE, Epic - DOSE."
+   },
+   {
+    "q": "Where does Akam Alrajhi Developments build in Egypt?",
+    "a": "Akam Alrajhi Developments develops projects in Al Dabaa."
+   },
+   {
+    "q": "What is the price of Akam Alrajhi Developments properties?",
+    "a": "Akam Alrajhi Developments properties on DealFinder start from EGP 10,750,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Akam Alrajhi Developments property?",
+    "a": "Browse Akam Alrajhi Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست اكام الراجحي للتطوير العقاري؟",
+    "a": "تأسست اكام الراجحي للتطوير العقاري عام 2022 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "من يقود شركة اكام الراجحي للتطوير العقاري؟",
+    "a": "يقود شركة اكام الراجحي للتطوير العقاري Edrees Mohamed."
+   },
+   {
+    "q": "كم عدد مشاريع اكام الراجحي للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك اكام الراجحي للتطوير العقاري 6 مشاريع مدرجة على DealFinder، مع 39 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع اكام الراجحي للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع اكام الراجحي للتطوير العقاري على DealFinder: Jay - DOSE، Sway Beyond- DOSE، Epic - DOSE."
+   },
+   {
+    "q": "أين تطوّر اكام الراجحي للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر اكام الراجحي للتطوير العقاري مشاريعها في الضبعة."
+   },
+   {
+    "q": "ما هي أسعار عقارات اكام الراجحي للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات اكام الراجحي للتطوير العقاري على DealFinder من 10,750,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من اكام الراجحي للتطوير العقاري؟",
+    "a": "تصفح قوائم اكام الراجحي للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Akam Alrajhi Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "اكام الراجحي للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 39 properties from Akam Alrajhi Developments across 6 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 39 عقاراً من اكام الراجحي للتطوير العقاري ضمن 6 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 342,
   "name": "Melee Development",
   "name_ar": "ميلي للتطوير العقاري",
@@ -2520,7 +2603,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/342/high.webp",
   "min_price": 5085304,
   "compounds_count": 7,
-  "properties_count": 284,
+  "properties_count": 290,
   "established_year": null,
   "areas": [
    "New Cairo",
@@ -2594,6 +2677,83 @@
   "meta_description_ar": "استكشف 185 عقاراً من ميلي للتطوير العقاري ضمن 5 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 76,
+  "name": "Living Yards Developments",
+  "name_ar": "ليفينج ياردز للتطوير العقاري",
+  "slug": "76-living-yards-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/76/high.webp",
+  "min_price": 3869610,
+  "compounds_count": 5,
+  "properties_count": 272,
+  "established_year": null,
+  "areas": [
+   "New Cairo",
+   "New Capital City"
+  ],
+  "areas_ar": [
+   "القاهرة الجديدة",
+   "العاصمة الإدارية الجديدة"
+  ],
+  "about": "Living Yards Developments is an Egyptian real estate developer. It currently has 139 properties for sale across 4 projects across New Cairo, New Capital City on DealFinder. Prices start from EGP 4,007,287.",
+  "about_ar": "ليفينج ياردز للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 139 عقاراً للبيع ضمن 4 مشاريع في القاهرة الجديدة، العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 4,007,287 جنيه.",
+  "faqs": [
+   {
+    "q": "Who leads Living Yards Developments?",
+    "a": "Living Yards Developments is led by Mr. Ayman Marzouk."
+   },
+   {
+    "q": "How many projects does Living Yards Developments have on DealFinder?",
+    "a": "Living Yards Developments has 4 projects listed on DealFinder with 139 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Living Yards Developments?",
+    "a": "Notable Living Yards Developments projects on DealFinder include Solay, The Loft Plaza, The Loft."
+   },
+   {
+    "q": "Where does Living Yards Developments build in Egypt?",
+    "a": "Living Yards Developments develops projects in New Cairo, New Capital City."
+   },
+   {
+    "q": "What is the price of Living Yards Developments properties?",
+    "a": "Living Yards Developments properties on DealFinder start from EGP 4,007,287. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Living Yards Developments property?",
+    "a": "Browse Living Yards Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "من يقود شركة ليفينج ياردز للتطوير العقاري؟",
+    "a": "يقود شركة ليفينج ياردز للتطوير العقاري شراكة بين مجموعة AM Group وEgyptian Swiss Group ويرأسها المهندس أيمن مرزوق.."
+   },
+   {
+    "q": "كم عدد مشاريع ليفينج ياردز للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك ليفينج ياردز للتطوير العقاري 4 مشاريع مدرجة على DealFinder، مع 139 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع ليفينج ياردز للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع ليفينج ياردز للتطوير العقاري على DealFinder: Solay، The Loft Plaza، The Loft."
+   },
+   {
+    "q": "أين تطوّر ليفينج ياردز للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر ليفينج ياردز للتطوير العقاري مشاريعها في القاهرة الجديدة، العاصمة الإدارية الجديدة."
+   },
+   {
+    "q": "ما هي أسعار عقارات ليفينج ياردز للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات ليفينج ياردز للتطوير العقاري على DealFinder من 4,007,287 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من ليفينج ياردز للتطوير العقاري؟",
+    "a": "تصفح قوائم ليفينج ياردز للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Living Yards Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "ليفينج ياردز للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 139 properties from Living Yards Developments across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 139 عقاراً من ليفينج ياردز للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 66,
   "name": "M Squared",
   "name_ar": "ام 2 للتطوير العقاري",
@@ -2601,7 +2761,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/66/high.webp",
   "min_price": 6683840.6,
   "compounds_count": 6,
-  "properties_count": 259,
+  "properties_count": 261,
   "established_year": 2012,
   "areas": [
    "Ras El Hekma",
@@ -2688,7 +2848,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/12/high.webp",
   "min_price": 14700000,
   "compounds_count": 19,
-  "properties_count": 258,
+  "properties_count": 259,
   "established_year": 1991,
   "areas": [
    "Somabay"
@@ -2851,91 +3011,87 @@
   "meta_description_ar": "استكشف 150 عقاراً من كريد للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 125,
-  "name": "Al - Borouj Misr Developments Group (ABM)",
-  "name_ar": "جروب البروج مصر للتطوير العقاري",
-  "slug": "125-al-borouj-misr-developments-group-abm",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/125/high.webp",
-  "min_price": 5042925,
-  "compounds_count": 6,
-  "properties_count": 241,
-  "established_year": 2006,
+  "nawy_id": 90,
+  "name": "Akam Developments",
+  "name_ar": "اكام للتطوير العقاري",
+  "slug": "90-akam-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/90/high.webp",
+  "min_price": 5526085,
+  "compounds_count": 2,
+  "properties_count": 258,
+  "established_year": 2018,
   "areas": [
-   "Sidi Abdel Rahman",
-   "Golden Square",
    "New Capital City"
   ],
   "areas_ar": [
-   "سيدي عبد الرحمن",
-   "جولدن سكوير",
    "العاصمة الإدارية الجديدة"
   ],
-  "about": "Al - Borouj Misr Developments Group (ABM) is an Egyptian real estate developer, established in 2006. It currently has 64 properties for sale across 5 projects across Sidi Abdel Rahman, Golden Square, New Capital City on DealFinder. Prices start from EGP 5,289,984.",
-  "about_ar": "جروب البروج مصر للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2006. تمتلك حالياً 64 عقاراً للبيع ضمن 5 مشاريع في سيدي عبد الرحمن، جولدن سكوير، العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 5,289,984 جنيه.",
+  "about": "Akam Developments is an Egyptian real estate developer, established in 2018. It currently has 95 properties for sale across 2 projects in New Capital City on DealFinder. Prices start from EGP 6,954,157.",
+  "about_ar": "اكام للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2018. تمتلك حالياً 95 عقاراً للبيع ضمن 2 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 6,954,157 جنيه.",
   "faqs": [
    {
-    "q": "When was Al - Borouj Misr Developments Group (ABM) established?",
-    "a": "Al - Borouj Misr Developments Group (ABM) was established in 2006 and is an Egyptian real estate developer."
+    "q": "When was Akam Developments established?",
+    "a": "Akam Developments was established in 2018 and is an Egyptian real estate developer."
    },
    {
-    "q": "Who leads Al - Borouj Misr Developments Group (ABM)?",
-    "a": "Al - Borouj Misr Developments Group (ABM) is led by Eng. Hazem El-Sherif."
+    "q": "Who leads Akam Developments?",
+    "a": "Akam Developments is led by Mr. Essam Mansour."
    },
    {
-    "q": "How many projects does Al - Borouj Misr Developments Group (ABM) have on DealFinder?",
-    "a": "Al - Borouj Misr Developments Group (ABM) has 5 projects listed on DealFinder with 64 available properties for sale."
+    "q": "How many projects does Akam Developments have on DealFinder?",
+    "a": "Akam Developments has 2 projects listed on DealFinder with 95 available properties for sale."
    },
    {
-    "q": "What are the main projects by Al - Borouj Misr Developments Group (ABM)?",
-    "a": "Notable Al - Borouj Misr Developments Group (ABM) projects on DealFinder include Bianchi Ilios, 6ixty Iconic Tower, 6ixty Walk One New Capital."
+    "q": "What are the main projects by Akam Developments?",
+    "a": "Notable Akam Developments projects on DealFinder include Scenario , Scene 7 ."
    },
    {
-    "q": "Where does Al - Borouj Misr Developments Group (ABM) build in Egypt?",
-    "a": "Al - Borouj Misr Developments Group (ABM) develops projects in Sidi Abdel Rahman, Golden Square, New Capital City."
+    "q": "Where does Akam Developments build in Egypt?",
+    "a": "Akam Developments develops projects in New Capital City."
    },
    {
-    "q": "What is the price of Al - Borouj Misr Developments Group (ABM) properties?",
-    "a": "Al - Borouj Misr Developments Group (ABM) properties on DealFinder start from EGP 5,289,984. Prices vary by project, unit type and payment plan."
+    "q": "What is the price of Akam Developments properties?",
+    "a": "Akam Developments properties on DealFinder start from EGP 6,954,157. Prices vary by project, unit type and payment plan."
    },
    {
-    "q": "How can I buy a Al - Borouj Misr Developments Group (ABM) property?",
-    "a": "Browse Al - Borouj Misr Developments Group (ABM)'s listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+    "q": "How can I buy a Akam Developments property?",
+    "a": "Browse Akam Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
    }
   ],
   "faqs_ar": [
    {
-    "q": "متى تأسست جروب البروج مصر للتطوير العقاري؟",
-    "a": "تأسست جروب البروج مصر للتطوير العقاري عام 2006 وهي شركة تطوير عقاري مصرية."
+    "q": "متى تأسست اكام للتطوير العقاري؟",
+    "a": "تأسست اكام للتطوير العقاري عام 2018 وهي شركة تطوير عقاري مصرية."
    },
    {
-    "q": "من يقود شركة جروب البروج مصر للتطوير العقاري؟",
-    "a": "يقود شركة جروب البروج مصر للتطوير العقاري Eng. Hazem El-Sherif."
+    "q": "من يقود شركة اكام للتطوير العقاري؟",
+    "a": "يقود شركة اكام للتطوير العقاري السيد عصام منصور.."
    },
    {
-    "q": "كم عدد مشاريع جروب البروج مصر للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك جروب البروج مصر للتطوير العقاري 5 مشاريع مدرجة على DealFinder، مع 64 عقاراً متاحاً للبيع."
+    "q": "كم عدد مشاريع اكام للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك اكام للتطوير العقاري 2 مشاريع مدرجة على DealFinder، مع 95 عقاراً متاحاً للبيع."
    },
    {
-    "q": "ما هي أبرز مشاريع جروب البروج مصر للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع جروب البروج مصر للتطوير العقاري على DealFinder: Bianchi Ilios، 6ixty Iconic Tower، 6ixty Walk One New Capital."
+    "q": "ما هي أبرز مشاريع اكام للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع اكام للتطوير العقاري على DealFinder: Scenario ، Scene 7 ."
    },
    {
-    "q": "أين تطوّر جروب البروج مصر للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر جروب البروج مصر للتطوير العقاري مشاريعها في سيدي عبد الرحمن، جولدن سكوير، العاصمة الإدارية الجديدة."
+    "q": "أين تطوّر اكام للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر اكام للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
    },
    {
-    "q": "ما هي أسعار عقارات جروب البروج مصر للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات جروب البروج مصر للتطوير العقاري على DealFinder من 5,289,984 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+    "q": "ما هي أسعار عقارات اكام للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات اكام للتطوير العقاري على DealFinder من 6,954,157 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
    },
    {
-    "q": "كيف يمكنني شراء عقار من جروب البروج مصر للتطوير العقاري؟",
-    "a": "تصفح قوائم جروب البروج مصر للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+    "q": "كيف يمكنني شراء عقار من اكام للتطوير العقاري؟",
+    "a": "تصفح قوائم اكام للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
    }
   ],
-  "meta_title": "Al - Borouj Misr Developments Group (ABM) — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "جروب البروج مصر للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 64 properties from Al - Borouj Misr Developments Group (ABM) across 5 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 64 عقاراً من جروب البروج مصر للتطوير العقاري ضمن 5 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+  "meta_title": "Akam Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "اكام للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 95 properties from Akam Developments across 2 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 95 عقاراً من اكام للتطوير العقاري ضمن 2 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 64,
@@ -2943,9 +3099,9 @@
   "name_ar": "ذا واترواي ديفلوبمنتس",
   "slug": "64-the-waterway-developments",
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/64/high.webp",
-  "min_price": 10000000,
+  "min_price": 7520000,
   "compounds_count": 17,
-  "properties_count": 241,
+  "properties_count": 246,
   "established_year": 2010,
   "areas": [
    "New Capital City",
@@ -3033,6 +3189,93 @@
   "meta_description_ar": "استكشف 296 عقاراً من ذا واترواي ديفلوبمنتس ضمن 16 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 125,
+  "name": "Al - Borouj Misr Developments Group (ABM)",
+  "name_ar": "جروب البروج مصر للتطوير العقاري",
+  "slug": "125-al-borouj-misr-developments-group-abm",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/125/high.webp",
+  "min_price": 5042925,
+  "compounds_count": 6,
+  "properties_count": 241,
+  "established_year": 2006,
+  "areas": [
+   "Sidi Abdel Rahman",
+   "Golden Square",
+   "New Capital City"
+  ],
+  "areas_ar": [
+   "سيدي عبد الرحمن",
+   "جولدن سكوير",
+   "العاصمة الإدارية الجديدة"
+  ],
+  "about": "Al - Borouj Misr Developments Group (ABM) is an Egyptian real estate developer, established in 2006. It currently has 64 properties for sale across 5 projects across Sidi Abdel Rahman, Golden Square, New Capital City on DealFinder. Prices start from EGP 5,289,984.",
+  "about_ar": "جروب البروج مصر للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2006. تمتلك حالياً 64 عقاراً للبيع ضمن 5 مشاريع في سيدي عبد الرحمن، جولدن سكوير، العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 5,289,984 جنيه.",
+  "faqs": [
+   {
+    "q": "When was Al - Borouj Misr Developments Group (ABM) established?",
+    "a": "Al - Borouj Misr Developments Group (ABM) was established in 2006 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Who leads Al - Borouj Misr Developments Group (ABM)?",
+    "a": "Al - Borouj Misr Developments Group (ABM) is led by Eng. Hazem El-Sherif."
+   },
+   {
+    "q": "How many projects does Al - Borouj Misr Developments Group (ABM) have on DealFinder?",
+    "a": "Al - Borouj Misr Developments Group (ABM) has 5 projects listed on DealFinder with 64 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Al - Borouj Misr Developments Group (ABM)?",
+    "a": "Notable Al - Borouj Misr Developments Group (ABM) projects on DealFinder include Bianchi Ilios, 6ixty Iconic Tower, 6ixty Walk One New Capital."
+   },
+   {
+    "q": "Where does Al - Borouj Misr Developments Group (ABM) build in Egypt?",
+    "a": "Al - Borouj Misr Developments Group (ABM) develops projects in Sidi Abdel Rahman, Golden Square, New Capital City."
+   },
+   {
+    "q": "What is the price of Al - Borouj Misr Developments Group (ABM) properties?",
+    "a": "Al - Borouj Misr Developments Group (ABM) properties on DealFinder start from EGP 5,289,984. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Al - Borouj Misr Developments Group (ABM) property?",
+    "a": "Browse Al - Borouj Misr Developments Group (ABM)'s listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست جروب البروج مصر للتطوير العقاري؟",
+    "a": "تأسست جروب البروج مصر للتطوير العقاري عام 2006 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "من يقود شركة جروب البروج مصر للتطوير العقاري؟",
+    "a": "يقود شركة جروب البروج مصر للتطوير العقاري Eng. Hazem El-Sherif."
+   },
+   {
+    "q": "كم عدد مشاريع جروب البروج مصر للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك جروب البروج مصر للتطوير العقاري 5 مشاريع مدرجة على DealFinder، مع 64 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع جروب البروج مصر للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع جروب البروج مصر للتطوير العقاري على DealFinder: Bianchi Ilios، 6ixty Iconic Tower، 6ixty Walk One New Capital."
+   },
+   {
+    "q": "أين تطوّر جروب البروج مصر للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر جروب البروج مصر للتطوير العقاري مشاريعها في سيدي عبد الرحمن، جولدن سكوير، العاصمة الإدارية الجديدة."
+   },
+   {
+    "q": "ما هي أسعار عقارات جروب البروج مصر للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات جروب البروج مصر للتطوير العقاري على DealFinder من 5,289,984 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من جروب البروج مصر للتطوير العقاري؟",
+    "a": "تصفح قوائم جروب البروج مصر للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Al - Borouj Misr Developments Group (ABM) — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "جروب البروج مصر للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 64 properties from Al - Borouj Misr Developments Group (ABM) across 5 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 64 عقاراً من جروب البروج مصر للتطوير العقاري ضمن 5 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 36,
   "name": "Madaar Development",
   "name_ar": "مدار للتطوير العقاري",
@@ -3040,7 +3283,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/36/high.webp",
   "min_price": 12538190,
   "compounds_count": 16,
-  "properties_count": 237,
+  "properties_count": 238,
   "established_year": 2015,
   "areas": [
    "Ain Sokhna",
@@ -3120,83 +3363,6 @@
   "meta_description_ar": "استكشف 57 عقاراً من مدار للتطوير العقاري ضمن 13 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 76,
-  "name": "Living Yards Developments",
-  "name_ar": "ليفينج ياردز للتطوير العقاري",
-  "slug": "76-living-yards-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/76/high.webp",
-  "min_price": 3869610,
-  "compounds_count": 5,
-  "properties_count": 236,
-  "established_year": null,
-  "areas": [
-   "New Cairo",
-   "New Capital City"
-  ],
-  "areas_ar": [
-   "القاهرة الجديدة",
-   "العاصمة الإدارية الجديدة"
-  ],
-  "about": "Living Yards Developments is an Egyptian real estate developer. It currently has 139 properties for sale across 4 projects across New Cairo, New Capital City on DealFinder. Prices start from EGP 4,007,287.",
-  "about_ar": "ليفينج ياردز للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 139 عقاراً للبيع ضمن 4 مشاريع في القاهرة الجديدة، العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 4,007,287 جنيه.",
-  "faqs": [
-   {
-    "q": "Who leads Living Yards Developments?",
-    "a": "Living Yards Developments is led by Mr. Ayman Marzouk."
-   },
-   {
-    "q": "How many projects does Living Yards Developments have on DealFinder?",
-    "a": "Living Yards Developments has 4 projects listed on DealFinder with 139 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Living Yards Developments?",
-    "a": "Notable Living Yards Developments projects on DealFinder include Solay, The Loft Plaza, The Loft."
-   },
-   {
-    "q": "Where does Living Yards Developments build in Egypt?",
-    "a": "Living Yards Developments develops projects in New Cairo, New Capital City."
-   },
-   {
-    "q": "What is the price of Living Yards Developments properties?",
-    "a": "Living Yards Developments properties on DealFinder start from EGP 4,007,287. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Living Yards Developments property?",
-    "a": "Browse Living Yards Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "من يقود شركة ليفينج ياردز للتطوير العقاري؟",
-    "a": "يقود شركة ليفينج ياردز للتطوير العقاري شراكة بين مجموعة AM Group وEgyptian Swiss Group ويرأسها المهندس أيمن مرزوق.."
-   },
-   {
-    "q": "كم عدد مشاريع ليفينج ياردز للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك ليفينج ياردز للتطوير العقاري 4 مشاريع مدرجة على DealFinder، مع 139 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع ليفينج ياردز للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع ليفينج ياردز للتطوير العقاري على DealFinder: Solay، The Loft Plaza، The Loft."
-   },
-   {
-    "q": "أين تطوّر ليفينج ياردز للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر ليفينج ياردز للتطوير العقاري مشاريعها في القاهرة الجديدة، العاصمة الإدارية الجديدة."
-   },
-   {
-    "q": "ما هي أسعار عقارات ليفينج ياردز للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات ليفينج ياردز للتطوير العقاري على DealFinder من 4,007,287 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من ليفينج ياردز للتطوير العقاري؟",
-    "a": "تصفح قوائم ليفينج ياردز للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Living Yards Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "ليفينج ياردز للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 139 properties from Living Yards Developments across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 139 عقاراً من ليفينج ياردز للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 497,
   "name": "One Of One Developments",
   "name_ar": "وان اوف وان للتطوير العقاري",
@@ -3266,89 +3432,6 @@
   "meta_description_ar": "استكشف 244 عقاراً من وان اوف وان للتطوير العقاري ضمن 2 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 90,
-  "name": "Akam Developments",
-  "name_ar": "اكام للتطوير العقاري",
-  "slug": "90-akam-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/90/high.webp",
-  "min_price": 5526085,
-  "compounds_count": 2,
-  "properties_count": 209,
-  "established_year": 2018,
-  "areas": [
-   "New Capital City"
-  ],
-  "areas_ar": [
-   "العاصمة الإدارية الجديدة"
-  ],
-  "about": "Akam Developments is an Egyptian real estate developer, established in 2018. It currently has 95 properties for sale across 2 projects in New Capital City on DealFinder. Prices start from EGP 6,954,157.",
-  "about_ar": "اكام للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2018. تمتلك حالياً 95 عقاراً للبيع ضمن 2 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 6,954,157 جنيه.",
-  "faqs": [
-   {
-    "q": "When was Akam Developments established?",
-    "a": "Akam Developments was established in 2018 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Who leads Akam Developments?",
-    "a": "Akam Developments is led by Mr. Essam Mansour."
-   },
-   {
-    "q": "How many projects does Akam Developments have on DealFinder?",
-    "a": "Akam Developments has 2 projects listed on DealFinder with 95 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Akam Developments?",
-    "a": "Notable Akam Developments projects on DealFinder include Scenario , Scene 7 ."
-   },
-   {
-    "q": "Where does Akam Developments build in Egypt?",
-    "a": "Akam Developments develops projects in New Capital City."
-   },
-   {
-    "q": "What is the price of Akam Developments properties?",
-    "a": "Akam Developments properties on DealFinder start from EGP 6,954,157. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Akam Developments property?",
-    "a": "Browse Akam Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست اكام للتطوير العقاري؟",
-    "a": "تأسست اكام للتطوير العقاري عام 2018 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "من يقود شركة اكام للتطوير العقاري؟",
-    "a": "يقود شركة اكام للتطوير العقاري السيد عصام منصور.."
-   },
-   {
-    "q": "كم عدد مشاريع اكام للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك اكام للتطوير العقاري 2 مشاريع مدرجة على DealFinder، مع 95 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع اكام للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع اكام للتطوير العقاري على DealFinder: Scenario ، Scene 7 ."
-   },
-   {
-    "q": "أين تطوّر اكام للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر اكام للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
-   },
-   {
-    "q": "ما هي أسعار عقارات اكام للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات اكام للتطوير العقاري على DealFinder من 6,954,157 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من اكام للتطوير العقاري؟",
-    "a": "تصفح قوائم اكام للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Akam Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "اكام للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 95 properties from Akam Developments across 2 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 95 عقاراً من اكام للتطوير العقاري ضمن 2 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 206,
   "name": "AMG (Ava Mina Group)",
   "name_ar": "افا مينا جروب",
@@ -3356,7 +3439,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/206/high.webp",
   "min_price": 4192160,
   "compounds_count": 3,
-  "properties_count": 207,
+  "properties_count": 209,
   "established_year": null,
   "areas": [
    "New Capital City"
@@ -3839,6 +3922,65 @@
   "meta_description_ar": "استكشف 245 عقاراً من ايدج هولدينج للتطوير العقاري ضمن 2 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 297,
+  "name": "Four Season Group for Real Estate Development",
+  "name_ar": "فور سيزون جروب للتطوير العقاري",
+  "slug": "297-four-season-group-for-real-estate-development",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/297/high.webp",
+  "min_price": 4800000,
+  "compounds_count": 1,
+  "properties_count": 164,
+  "established_year": 2019,
+  "areas": [
+   "New Capital City"
+  ],
+  "areas_ar": [
+   "العاصمة الإدارية الجديدة"
+  ],
+  "about": "Four Season Group for Real Estate Development is an Egyptian real estate developer, established in 2019. Browse this developer's profile and register your interest to be notified when new Four Season Group for Real Estate Development units launch.",
+  "about_ar": "فور سيزون جروب للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2019. تصفح ملف الشركة وسجّل اهتمامك لتصلك أحدث المشاريع فور إطلاقها من فور سيزون جروب للتطوير العقاري.",
+  "faqs": [
+   {
+    "q": "When was Four Season Group for Real Estate Development established?",
+    "a": "Four Season Group for Real Estate Development was established in 2019 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Does Four Season Group for Real Estate Development have properties for sale on DealFinder?",
+    "a": "Four Season Group for Real Estate Development has no primary units listed right now. Register your interest on this page and our team will notify you the moment new projects launch."
+   },
+   {
+    "q": "Where does Four Season Group for Real Estate Development build in Egypt?",
+    "a": "Four Season Group for Real Estate Development develops projects in New Capital City."
+   },
+   {
+    "q": "How can I buy a Four Season Group for Real Estate Development property?",
+    "a": "Browse Four Season Group for Real Estate Development's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست فور سيزون جروب للتطوير العقاري؟",
+    "a": "تأسست فور سيزون جروب للتطوير العقاري عام 2019 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "هل تمتلك فور سيزون جروب للتطوير العقاري عقارات للبيع على DealFinder؟",
+    "a": "لا توجد وحدات أولية مدرجة حالياً. سجّل اهتمامك على هذه الصفحة وسيتواصل معك فريقنا فور إطلاق مشاريع جديدة."
+   },
+   {
+    "q": "أين تطوّر فور سيزون جروب للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر فور سيزون جروب للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من فور سيزون جروب للتطوير العقاري؟",
+    "a": "تصفح قوائم فور سيزون جروب للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Four Season Group for Real Estate Development — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "فور سيزون جروب للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Four Season Group for Real Estate Development developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
+  "meta_description_ar": "صفحة فور سيزون جروب للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
+ },
+ {
   "nawy_id": 96,
   "name": "Altameer Arabian Developments CO.",
   "name_ar": "شركه التعمير اريبيان للتطوير العقاري",
@@ -3904,148 +4046,6 @@
   "meta_title_ar": "شركه التعمير اريبيان للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 332 properties from Altameer Arabian Developments CO. across 3 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 332 عقاراً من شركه التعمير اريبيان للتطوير العقاري ضمن 3 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
-  "nawy_id": 297,
-  "name": "Four Season Group for Real Estate Development",
-  "name_ar": "فور سيزون جروب للتطوير العقاري",
-  "slug": "297-four-season-group-for-real-estate-development",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/297/high.webp",
-  "min_price": 5250000,
-  "compounds_count": 1,
-  "properties_count": 160,
-  "established_year": 2019,
-  "areas": [
-   "New Capital City"
-  ],
-  "areas_ar": [
-   "العاصمة الإدارية الجديدة"
-  ],
-  "about": "Four Season Group for Real Estate Development is an Egyptian real estate developer, established in 2019. Browse this developer's profile and register your interest to be notified when new Four Season Group for Real Estate Development units launch.",
-  "about_ar": "فور سيزون جروب للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2019. تصفح ملف الشركة وسجّل اهتمامك لتصلك أحدث المشاريع فور إطلاقها من فور سيزون جروب للتطوير العقاري.",
-  "faqs": [
-   {
-    "q": "When was Four Season Group for Real Estate Development established?",
-    "a": "Four Season Group for Real Estate Development was established in 2019 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Does Four Season Group for Real Estate Development have properties for sale on DealFinder?",
-    "a": "Four Season Group for Real Estate Development has no primary units listed right now. Register your interest on this page and our team will notify you the moment new projects launch."
-   },
-   {
-    "q": "Where does Four Season Group for Real Estate Development build in Egypt?",
-    "a": "Four Season Group for Real Estate Development develops projects in New Capital City."
-   },
-   {
-    "q": "How can I buy a Four Season Group for Real Estate Development property?",
-    "a": "Browse Four Season Group for Real Estate Development's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست فور سيزون جروب للتطوير العقاري؟",
-    "a": "تأسست فور سيزون جروب للتطوير العقاري عام 2019 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "هل تمتلك فور سيزون جروب للتطوير العقاري عقارات للبيع على DealFinder؟",
-    "a": "لا توجد وحدات أولية مدرجة حالياً. سجّل اهتمامك على هذه الصفحة وسيتواصل معك فريقنا فور إطلاق مشاريع جديدة."
-   },
-   {
-    "q": "أين تطوّر فور سيزون جروب للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر فور سيزون جروب للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من فور سيزون جروب للتطوير العقاري؟",
-    "a": "تصفح قوائم فور سيزون جروب للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Four Season Group for Real Estate Development — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "فور سيزون جروب للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Four Season Group for Real Estate Development developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
-  "meta_description_ar": "صفحة فور سيزون جروب للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
- },
- {
-  "nawy_id": 224,
-  "name": "Akam Alrajhi Developments",
-  "name_ar": "اكام الراجحي للتطوير العقاري",
-  "slug": "224-akam-alrajhi-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/224/high.webp",
-  "min_price": 9750000,
-  "compounds_count": 7,
-  "properties_count": 153,
-  "established_year": 2022,
-  "areas": [
-   "Al Dabaa"
-  ],
-  "areas_ar": [
-   "الضبعة"
-  ],
-  "about": "Akam Alrajhi Developments is an Egyptian real estate developer, established in 2022. It currently has 39 properties for sale across 6 projects in Al Dabaa on DealFinder. Prices start from EGP 10,750,000.",
-  "about_ar": "اكام الراجحي للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2022. تمتلك حالياً 39 عقاراً للبيع ضمن 6 مشاريع في الضبعة على DealFinder. تبدأ الأسعار من 10,750,000 جنيه.",
-  "faqs": [
-   {
-    "q": "When was Akam Alrajhi Developments established?",
-    "a": "Akam Alrajhi Developments was established in 2022 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Who leads Akam Alrajhi Developments?",
-    "a": "Akam Alrajhi Developments is led by Edrees Mohamed."
-   },
-   {
-    "q": "How many projects does Akam Alrajhi Developments have on DealFinder?",
-    "a": "Akam Alrajhi Developments has 6 projects listed on DealFinder with 39 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Akam Alrajhi Developments?",
-    "a": "Notable Akam Alrajhi Developments projects on DealFinder include Jay - DOSE, Sway Beyond- DOSE, Epic - DOSE."
-   },
-   {
-    "q": "Where does Akam Alrajhi Developments build in Egypt?",
-    "a": "Akam Alrajhi Developments develops projects in Al Dabaa."
-   },
-   {
-    "q": "What is the price of Akam Alrajhi Developments properties?",
-    "a": "Akam Alrajhi Developments properties on DealFinder start from EGP 10,750,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Akam Alrajhi Developments property?",
-    "a": "Browse Akam Alrajhi Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست اكام الراجحي للتطوير العقاري؟",
-    "a": "تأسست اكام الراجحي للتطوير العقاري عام 2022 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "من يقود شركة اكام الراجحي للتطوير العقاري؟",
-    "a": "يقود شركة اكام الراجحي للتطوير العقاري Edrees Mohamed."
-   },
-   {
-    "q": "كم عدد مشاريع اكام الراجحي للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك اكام الراجحي للتطوير العقاري 6 مشاريع مدرجة على DealFinder، مع 39 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع اكام الراجحي للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع اكام الراجحي للتطوير العقاري على DealFinder: Jay - DOSE، Sway Beyond- DOSE، Epic - DOSE."
-   },
-   {
-    "q": "أين تطوّر اكام الراجحي للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر اكام الراجحي للتطوير العقاري مشاريعها في الضبعة."
-   },
-   {
-    "q": "ما هي أسعار عقارات اكام الراجحي للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات اكام الراجحي للتطوير العقاري على DealFinder من 10,750,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من اكام الراجحي للتطوير العقاري؟",
-    "a": "تصفح قوائم اكام الراجحي للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Akam Alrajhi Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "اكام الراجحي للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 39 properties from Akam Alrajhi Developments across 6 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 39 عقاراً من اكام الراجحي للتطوير العقاري ضمن 6 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 329,
@@ -4117,6 +4117,93 @@
   "meta_title_ar": "دبي مصر — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Dubai Misr developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
   "meta_description_ar": "صفحة دبي مصر على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
+ },
+ {
+  "nawy_id": 189,
+  "name": "IGI Real Estate",
+  "name_ar": "اي جي اي ريل استيت",
+  "slug": "189-igi-real-estate",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/189/high.webp",
+  "min_price": 3622000,
+  "compounds_count": 10,
+  "properties_count": 147,
+  "established_year": 1994,
+  "areas": [
+   "6th of October City",
+   "October Gardens",
+   "New Cairo"
+  ],
+  "areas_ar": [
+   "مدينة السادس من أكتوبر",
+   "حدائق اكتوبر",
+   "القاهرة الجديدة"
+  ],
+  "about": "IGI Real Estate is an Egyptian real estate developer, established in 1994. It currently has 106 properties for sale across 10 projects across 6th of October City, October Gardens, New Cairo on DealFinder. Prices start from EGP 3,478,000.",
+  "about_ar": "اي جي اي ريل استيت هي شركة تطوير عقاري مصرية، تأسست عام 1994. تمتلك حالياً 106 عقاراً للبيع ضمن 10 مشاريع في مدينة السادس من أكتوبر، حدائق اكتوبر، القاهرة الجديدة على DealFinder. تبدأ الأسعار من 3,478,000 جنيه.",
+  "faqs": [
+   {
+    "q": "When was IGI Real Estate established?",
+    "a": "IGI Real Estate was established in 1994 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Who leads IGI Real Estate?",
+    "a": "IGI Real Estate is led by Eng. Sherif Moustafa."
+   },
+   {
+    "q": "How many projects does IGI Real Estate have on DealFinder?",
+    "a": "IGI Real Estate has 10 projects listed on DealFinder with 106 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by IGI Real Estate?",
+    "a": "Notable IGI Real Estate projects on DealFinder include Ashgar City, Ashgar Heights, Starla-Ashgar Heights."
+   },
+   {
+    "q": "Where does IGI Real Estate build in Egypt?",
+    "a": "IGI Real Estate develops projects in 6th of October City, October Gardens, New Cairo."
+   },
+   {
+    "q": "What is the price of IGI Real Estate properties?",
+    "a": "IGI Real Estate properties on DealFinder start from EGP 3,478,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a IGI Real Estate property?",
+    "a": "Browse IGI Real Estate's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست اي جي اي ريل استيت؟",
+    "a": "تأسست اي جي اي ريل استيت عام 1994 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "من يقود شركة اي جي اي ريل استيت؟",
+    "a": "يقود شركة اي جي اي ريل استيت خالد شتا."
+   },
+   {
+    "q": "كم عدد مشاريع اي جي اي ريل استيت على DealFinder؟",
+    "a": "تمتلك اي جي اي ريل استيت 10 مشاريع مدرجة على DealFinder، مع 106 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع اي جي اي ريل استيت؟",
+    "a": "تشمل أبرز مشاريع اي جي اي ريل استيت على DealFinder: Ashgar City، Ashgar Heights، Starla-Ashgar Heights."
+   },
+   {
+    "q": "أين تطوّر اي جي اي ريل استيت مشاريعها في مصر؟",
+    "a": "تطوّر اي جي اي ريل استيت مشاريعها في مدينة السادس من أكتوبر، حدائق اكتوبر، القاهرة الجديدة."
+   },
+   {
+    "q": "ما هي أسعار عقارات اي جي اي ريل استيت؟",
+    "a": "تبدأ أسعار عقارات اي جي اي ريل استيت على DealFinder من 3,478,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من اي جي اي ريل استيت؟",
+    "a": "تصفح قوائم اي جي اي ريل استيت على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "IGI Real Estate — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "اي جي اي ريل استيت — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 106 properties from IGI Real Estate across 10 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 106 عقاراً من اي جي اي ريل استيت ضمن 10 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 9087533646,
@@ -4432,93 +4519,6 @@
   "meta_description_ar": "استكشف 114 عقاراً من كورنرستون للتطوير العقاري ضمن 2 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
-  "nawy_id": 189,
-  "name": "IGI Real Estate",
-  "name_ar": "اي جي اي ريل استيت",
-  "slug": "189-igi-real-estate",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/189/high.webp",
-  "min_price": 3655000,
-  "compounds_count": 10,
-  "properties_count": 127,
-  "established_year": 1994,
-  "areas": [
-   "6th of October City",
-   "October Gardens",
-   "New Cairo"
-  ],
-  "areas_ar": [
-   "مدينة السادس من أكتوبر",
-   "حدائق اكتوبر",
-   "القاهرة الجديدة"
-  ],
-  "about": "IGI Real Estate is an Egyptian real estate developer, established in 1994. It currently has 106 properties for sale across 10 projects across 6th of October City, October Gardens, New Cairo on DealFinder. Prices start from EGP 3,478,000.",
-  "about_ar": "اي جي اي ريل استيت هي شركة تطوير عقاري مصرية، تأسست عام 1994. تمتلك حالياً 106 عقاراً للبيع ضمن 10 مشاريع في مدينة السادس من أكتوبر، حدائق اكتوبر، القاهرة الجديدة على DealFinder. تبدأ الأسعار من 3,478,000 جنيه.",
-  "faqs": [
-   {
-    "q": "When was IGI Real Estate established?",
-    "a": "IGI Real Estate was established in 1994 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Who leads IGI Real Estate?",
-    "a": "IGI Real Estate is led by Eng. Sherif Moustafa."
-   },
-   {
-    "q": "How many projects does IGI Real Estate have on DealFinder?",
-    "a": "IGI Real Estate has 10 projects listed on DealFinder with 106 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by IGI Real Estate?",
-    "a": "Notable IGI Real Estate projects on DealFinder include Ashgar City, Ashgar Heights, Starla-Ashgar Heights."
-   },
-   {
-    "q": "Where does IGI Real Estate build in Egypt?",
-    "a": "IGI Real Estate develops projects in 6th of October City, October Gardens, New Cairo."
-   },
-   {
-    "q": "What is the price of IGI Real Estate properties?",
-    "a": "IGI Real Estate properties on DealFinder start from EGP 3,478,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a IGI Real Estate property?",
-    "a": "Browse IGI Real Estate's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست اي جي اي ريل استيت؟",
-    "a": "تأسست اي جي اي ريل استيت عام 1994 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "من يقود شركة اي جي اي ريل استيت؟",
-    "a": "يقود شركة اي جي اي ريل استيت خالد شتا."
-   },
-   {
-    "q": "كم عدد مشاريع اي جي اي ريل استيت على DealFinder؟",
-    "a": "تمتلك اي جي اي ريل استيت 10 مشاريع مدرجة على DealFinder، مع 106 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع اي جي اي ريل استيت؟",
-    "a": "تشمل أبرز مشاريع اي جي اي ريل استيت على DealFinder: Ashgar City، Ashgar Heights، Starla-Ashgar Heights."
-   },
-   {
-    "q": "أين تطوّر اي جي اي ريل استيت مشاريعها في مصر؟",
-    "a": "تطوّر اي جي اي ريل استيت مشاريعها في مدينة السادس من أكتوبر، حدائق اكتوبر، القاهرة الجديدة."
-   },
-   {
-    "q": "ما هي أسعار عقارات اي جي اي ريل استيت؟",
-    "a": "تبدأ أسعار عقارات اي جي اي ريل استيت على DealFinder من 3,478,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من اي جي اي ريل استيت؟",
-    "a": "تصفح قوائم اي جي اي ريل استيت على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "IGI Real Estate — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "اي جي اي ريل استيت — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 106 properties from IGI Real Estate across 10 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 106 عقاراً من اي جي اي ريل استيت ضمن 10 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 305,
   "name": "Arabco Developments",
   "name_ar": "ارابكو ديفلوبمنتس",
@@ -4777,9 +4777,9 @@
   "name_ar": "توريك للتطوير العقاري",
   "slug": "513-torec-developments",
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/513/high.webp",
-  "min_price": 3961782,
+  "min_price": 3640890,
   "compounds_count": 4,
-  "properties_count": 107,
+  "properties_count": 112,
   "established_year": null,
   "areas": [
    "New Zayed",
@@ -4841,6 +4841,27 @@
   "meta_title_ar": "توريك للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 16 properties from Torec Developments across 3 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 16 عقاراً من توريك للتطوير العقاري ضمن 3 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
+  "nawy_id": 9020989962,
+  "name": "معمار الاشراف",
+  "name_ar": null,
+  "slug": "9020989962--",
+  "logo_url": null,
+  "established_year": null,
+  "areas": [],
+  "areas_ar": [],
+  "about": "معمار الاشراف is an Egyptian real estate developer.",
+  "about_ar": "معمار الاشراف هي شركة تطوير عقاري مصرية.",
+  "faqs": [],
+  "faqs_ar": [],
+  "meta_title": "معمار الاشراف — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "معمار الاشراف — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore properties from معمار الاشراف. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف عقارات معمار الاشراف. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder.",
+  "min_price": 1536331.52933333,
+  "compounds_count": 3,
+  "properties_count": 108
  },
  {
   "nawy_id": 111,
@@ -5707,6 +5728,57 @@
   "meta_description_ar": "استكشف 9 عقاراً من مصر إيطاليا للتطوير العقاري ضمن 13 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 471,
+  "name": "Leaders Developments",
+  "name_ar": "ليدرز للتطوير العقاري",
+  "slug": "471-leaders-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/471/high.webp",
+  "min_price": 3333333,
+  "compounds_count": 1,
+  "properties_count": 65,
+  "established_year": null,
+  "areas": [
+   "El Sheikh Zayed"
+  ],
+  "areas_ar": [
+   "الشيخ زايد"
+  ],
+  "about": "Leaders Developments is an Egyptian real estate developer. Browse this developer's profile and register your interest to be notified when new Leaders Developments units launch.",
+  "about_ar": "ليدرز للتطوير العقاري هي شركة تطوير عقاري مصرية. تصفح ملف الشركة وسجّل اهتمامك لتصلك أحدث المشاريع فور إطلاقها من ليدرز للتطوير العقاري.",
+  "faqs": [
+   {
+    "q": "Does Leaders Developments have properties for sale on DealFinder?",
+    "a": "Leaders Developments has no primary units listed right now. Register your interest on this page and our team will notify you the moment new projects launch."
+   },
+   {
+    "q": "Where does Leaders Developments build in Egypt?",
+    "a": "Leaders Developments develops projects in El Sheikh Zayed."
+   },
+   {
+    "q": "How can I buy a Leaders Developments property?",
+    "a": "Browse Leaders Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "هل تمتلك ليدرز للتطوير العقاري عقارات للبيع على DealFinder؟",
+    "a": "لا توجد وحدات أولية مدرجة حالياً. سجّل اهتمامك على هذه الصفحة وسيتواصل معك فريقنا فور إطلاق مشاريع جديدة."
+   },
+   {
+    "q": "أين تطوّر ليدرز للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر ليدرز للتطوير العقاري مشاريعها في الشيخ زايد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من ليدرز للتطوير العقاري؟",
+    "a": "تصفح قوائم ليدرز للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Leaders Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "ليدرز للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Leaders Developments developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
+  "meta_description_ar": "صفحة ليدرز للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
+ },
+ {
   "nawy_id": 22,
   "name": "Hassan Allam Properties",
   "name_ar": "حسن علام للعقارات",
@@ -5800,57 +5872,6 @@
   "meta_title_ar": "حسن علام للعقارات — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 43 properties from Hassan Allam Properties across 23 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 43 عقاراً من حسن علام للعقارات ضمن 23 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
-  "nawy_id": 471,
-  "name": "Leaders Developments",
-  "name_ar": "ليدرز للتطوير العقاري",
-  "slug": "471-leaders-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/471/high.webp",
-  "min_price": 3333333,
-  "compounds_count": 1,
-  "properties_count": 62,
-  "established_year": null,
-  "areas": [
-   "El Sheikh Zayed"
-  ],
-  "areas_ar": [
-   "الشيخ زايد"
-  ],
-  "about": "Leaders Developments is an Egyptian real estate developer. Browse this developer's profile and register your interest to be notified when new Leaders Developments units launch.",
-  "about_ar": "ليدرز للتطوير العقاري هي شركة تطوير عقاري مصرية. تصفح ملف الشركة وسجّل اهتمامك لتصلك أحدث المشاريع فور إطلاقها من ليدرز للتطوير العقاري.",
-  "faqs": [
-   {
-    "q": "Does Leaders Developments have properties for sale on DealFinder?",
-    "a": "Leaders Developments has no primary units listed right now. Register your interest on this page and our team will notify you the moment new projects launch."
-   },
-   {
-    "q": "Where does Leaders Developments build in Egypt?",
-    "a": "Leaders Developments develops projects in El Sheikh Zayed."
-   },
-   {
-    "q": "How can I buy a Leaders Developments property?",
-    "a": "Browse Leaders Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "هل تمتلك ليدرز للتطوير العقاري عقارات للبيع على DealFinder؟",
-    "a": "لا توجد وحدات أولية مدرجة حالياً. سجّل اهتمامك على هذه الصفحة وسيتواصل معك فريقنا فور إطلاق مشاريع جديدة."
-   },
-   {
-    "q": "أين تطوّر ليدرز للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر ليدرز للتطوير العقاري مشاريعها في الشيخ زايد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من ليدرز للتطوير العقاري؟",
-    "a": "تصفح قوائم ليدرز للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Leaders Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "ليدرز للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Leaders Developments developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
-  "meta_description_ar": "صفحة ليدرز للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
  },
  {
   "nawy_id": 381,
@@ -6488,27 +6509,6 @@
   "meta_description_ar": "صفحة اس تي ام للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
  },
  {
-  "nawy_id": 9020989962,
-  "name": "معمار الاشراف",
-  "name_ar": null,
-  "slug": "9020989962--",
-  "logo_url": null,
-  "established_year": null,
-  "areas": [],
-  "areas_ar": [],
-  "about": "معمار الاشراف is an Egyptian real estate developer.",
-  "about_ar": "معمار الاشراف هي شركة تطوير عقاري مصرية.",
-  "faqs": [],
-  "faqs_ar": [],
-  "meta_title": "معمار الاشراف — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "معمار الاشراف — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore properties from معمار الاشراف. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف عقارات معمار الاشراف. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder.",
-  "min_price": 2579661,
-  "compounds_count": 3,
-  "properties_count": 51
- },
- {
   "nawy_id": 123,
   "name": "MBG Developments",
   "name_ar": "ماستر بيلدر جروب للتطوير العقاري",
@@ -6771,73 +6771,6 @@
   "properties_count": 42
  },
  {
-  "nawy_id": 302,
-  "name": "Paragon Development",
-  "name_ar": "باراجون للتطوير العقاري",
-  "slug": "302-paragon-development",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/302/high.webp",
-  "min_price": 2099132,
-  "compounds_count": 3,
-  "properties_count": 41,
-  "established_year": null,
-  "areas": [
-   "New Capital City"
-  ],
-  "areas_ar": [
-   "العاصمة الإدارية الجديدة"
-  ],
-  "about": "Paragon Development is an Egyptian real estate developer. It currently has 61 properties for sale across 3 projects in New Capital City on DealFinder. Prices start from EGP 3,043,675.",
-  "about_ar": "باراجون للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 61 عقاراً للبيع ضمن 3 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 3,043,675 جنيه.",
-  "faqs": [
-   {
-    "q": "How many projects does Paragon Development have on DealFinder?",
-    "a": "Paragon Development has 3 projects listed on DealFinder with 61 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Paragon Development?",
-    "a": "Notable Paragon Development projects on DealFinder include Paragon 2, Paragon 3, Paragon 1."
-   },
-   {
-    "q": "Where does Paragon Development build in Egypt?",
-    "a": "Paragon Development develops projects in New Capital City."
-   },
-   {
-    "q": "What is the price of Paragon Development properties?",
-    "a": "Paragon Development properties on DealFinder start from EGP 3,043,675. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Paragon Development property?",
-    "a": "Browse Paragon Development's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "كم عدد مشاريع باراجون للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك باراجون للتطوير العقاري 3 مشاريع مدرجة على DealFinder، مع 61 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع باراجون للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع باراجون للتطوير العقاري على DealFinder: Paragon 2، Paragon 3، Paragon 1."
-   },
-   {
-    "q": "أين تطوّر باراجون للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر باراجون للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
-   },
-   {
-    "q": "ما هي أسعار عقارات باراجون للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات باراجون للتطوير العقاري على DealFinder من 3,043,675 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من باراجون للتطوير العقاري؟",
-    "a": "تصفح قوائم باراجون للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Paragon Development — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "باراجون للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 61 properties from Paragon Development across 3 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 61 عقاراً من باراجون للتطوير العقاري ضمن 3 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
   "nawy_id": 239,
   "name": "Shehab Mazhar",
   "name_ar": "شهاب مظهر",
@@ -6845,7 +6778,7 @@
   "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/239/high.webp",
   "min_price": 17000000,
   "compounds_count": 1,
-  "properties_count": 39,
+  "properties_count": 42,
   "established_year": null,
   "areas": [
    "Sidi Heneish"
@@ -6911,6 +6844,73 @@
   "meta_title_ar": "شهاب مظهر — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 38 properties from Shehab Mazhar across 1 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 38 عقاراً من شهاب مظهر ضمن 1 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
+  "nawy_id": 302,
+  "name": "Paragon Development",
+  "name_ar": "باراجون للتطوير العقاري",
+  "slug": "302-paragon-development",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/302/high.webp",
+  "min_price": 2099132,
+  "compounds_count": 3,
+  "properties_count": 41,
+  "established_year": null,
+  "areas": [
+   "New Capital City"
+  ],
+  "areas_ar": [
+   "العاصمة الإدارية الجديدة"
+  ],
+  "about": "Paragon Development is an Egyptian real estate developer. It currently has 61 properties for sale across 3 projects in New Capital City on DealFinder. Prices start from EGP 3,043,675.",
+  "about_ar": "باراجون للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 61 عقاراً للبيع ضمن 3 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 3,043,675 جنيه.",
+  "faqs": [
+   {
+    "q": "How many projects does Paragon Development have on DealFinder?",
+    "a": "Paragon Development has 3 projects listed on DealFinder with 61 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Paragon Development?",
+    "a": "Notable Paragon Development projects on DealFinder include Paragon 2, Paragon 3, Paragon 1."
+   },
+   {
+    "q": "Where does Paragon Development build in Egypt?",
+    "a": "Paragon Development develops projects in New Capital City."
+   },
+   {
+    "q": "What is the price of Paragon Development properties?",
+    "a": "Paragon Development properties on DealFinder start from EGP 3,043,675. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Paragon Development property?",
+    "a": "Browse Paragon Development's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "كم عدد مشاريع باراجون للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك باراجون للتطوير العقاري 3 مشاريع مدرجة على DealFinder، مع 61 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع باراجون للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع باراجون للتطوير العقاري على DealFinder: Paragon 2، Paragon 3، Paragon 1."
+   },
+   {
+    "q": "أين تطوّر باراجون للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر باراجون للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
+   },
+   {
+    "q": "ما هي أسعار عقارات باراجون للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات باراجون للتطوير العقاري على DealFinder من 3,043,675 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من باراجون للتطوير العقاري؟",
+    "a": "تصفح قوائم باراجون للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Paragon Development — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "باراجون للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 61 properties from Paragon Development across 3 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 61 عقاراً من باراجون للتطوير العقاري ضمن 3 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 414,
@@ -7481,6 +7481,91 @@
   "meta_description_ar": "استكشف 31 عقاراً من الكازار ديفلوبمنت ضمن 6 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
+  "nawy_id": 75,
+  "name": "Starlight Developments",
+  "name_ar": "ستارلايت للتطوير العقاري",
+  "slug": "75-starlight-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/75/high.webp",
+  "min_price": 10000000,
+  "compounds_count": 8,
+  "properties_count": 30,
+  "established_year": 2015,
+  "areas": [
+   "New Cairo",
+   "Ras El Hekma"
+  ],
+  "areas_ar": [
+   "القاهرة الجديدة",
+   "رأس الحكمة"
+  ],
+  "about": "Starlight Developments is an Egyptian real estate developer, established in 2015. It currently has 20 properties for sale across 4 projects across New Cairo, Ras El Hekma on DealFinder. Prices start from EGP 17,640,000.",
+  "about_ar": "ستارلايت للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2015. تمتلك حالياً 20 عقاراً للبيع ضمن 4 مشاريع في القاهرة الجديدة، رأس الحكمة على DealFinder. تبدأ الأسعار من 17,640,000 جنيه.",
+  "faqs": [
+   {
+    "q": "When was Starlight Developments established?",
+    "a": "Starlight Developments was established in 2015 and is an Egyptian real estate developer."
+   },
+   {
+    "q": "Who leads Starlight Developments?",
+    "a": "Starlight Developments is led by Sherif AbouTaleb."
+   },
+   {
+    "q": "How many projects does Starlight Developments have on DealFinder?",
+    "a": "Starlight Developments has 4 projects listed on DealFinder with 20 available properties for sale."
+   },
+   {
+    "q": "What are the main projects by Starlight Developments?",
+    "a": "Notable Starlight Developments projects on DealFinder include Urbn K, Katameya Creeks, See The Sea."
+   },
+   {
+    "q": "Where does Starlight Developments build in Egypt?",
+    "a": "Starlight Developments develops projects in New Cairo, Ras El Hekma."
+   },
+   {
+    "q": "What is the price of Starlight Developments properties?",
+    "a": "Starlight Developments properties on DealFinder start from EGP 17,640,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a Starlight Developments property?",
+    "a": "Browse Starlight Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "متى تأسست ستارلايت للتطوير العقاري؟",
+    "a": "تأسست ستارلايت للتطوير العقاري عام 2015 وهي شركة تطوير عقاري مصرية."
+   },
+   {
+    "q": "من يقود شركة ستارلايت للتطوير العقاري؟",
+    "a": "يقود شركة ستارلايت للتطوير العقاري شريف أبو طالب.."
+   },
+   {
+    "q": "كم عدد مشاريع ستارلايت للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك ستارلايت للتطوير العقاري 4 مشاريع مدرجة على DealFinder، مع 20 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "ما هي أبرز مشاريع ستارلايت للتطوير العقاري؟",
+    "a": "تشمل أبرز مشاريع ستارلايت للتطوير العقاري على DealFinder: Urbn K، Katameya Creeks، See The Sea."
+   },
+   {
+    "q": "أين تطوّر ستارلايت للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر ستارلايت للتطوير العقاري مشاريعها في القاهرة الجديدة، رأس الحكمة."
+   },
+   {
+    "q": "ما هي أسعار عقارات ستارلايت للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات ستارلايت للتطوير العقاري على DealFinder من 17,640,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من ستارلايت للتطوير العقاري؟",
+    "a": "تصفح قوائم ستارلايت للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "Starlight Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "ستارلايت للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "Explore 20 properties from Starlight Developments across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
+  "meta_description_ar": "استكشف 20 عقاراً من ستارلايت للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
   "nawy_id": 63,
   "name": "Dorra Group",
   "name_ar": "دره جروب",
@@ -8043,91 +8128,6 @@
   "meta_title_ar": "الجازي مصر للاستثمار العقاري — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 33 properties from Al Jazi Egypt across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 33 عقاراً من الجازي مصر للاستثمار العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
- },
- {
-  "nawy_id": 75,
-  "name": "Starlight Developments",
-  "name_ar": "ستارلايت للتطوير العقاري",
-  "slug": "75-starlight-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/75/high.webp",
-  "min_price": 18040000,
-  "compounds_count": 7,
-  "properties_count": 26,
-  "established_year": 2015,
-  "areas": [
-   "New Cairo",
-   "Ras El Hekma"
-  ],
-  "areas_ar": [
-   "القاهرة الجديدة",
-   "رأس الحكمة"
-  ],
-  "about": "Starlight Developments is an Egyptian real estate developer, established in 2015. It currently has 20 properties for sale across 4 projects across New Cairo, Ras El Hekma on DealFinder. Prices start from EGP 17,640,000.",
-  "about_ar": "ستارلايت للتطوير العقاري هي شركة تطوير عقاري مصرية، تأسست عام 2015. تمتلك حالياً 20 عقاراً للبيع ضمن 4 مشاريع في القاهرة الجديدة، رأس الحكمة على DealFinder. تبدأ الأسعار من 17,640,000 جنيه.",
-  "faqs": [
-   {
-    "q": "When was Starlight Developments established?",
-    "a": "Starlight Developments was established in 2015 and is an Egyptian real estate developer."
-   },
-   {
-    "q": "Who leads Starlight Developments?",
-    "a": "Starlight Developments is led by Sherif AbouTaleb."
-   },
-   {
-    "q": "How many projects does Starlight Developments have on DealFinder?",
-    "a": "Starlight Developments has 4 projects listed on DealFinder with 20 available properties for sale."
-   },
-   {
-    "q": "What are the main projects by Starlight Developments?",
-    "a": "Notable Starlight Developments projects on DealFinder include Urbn K, Katameya Creeks, See The Sea."
-   },
-   {
-    "q": "Where does Starlight Developments build in Egypt?",
-    "a": "Starlight Developments develops projects in New Cairo, Ras El Hekma."
-   },
-   {
-    "q": "What is the price of Starlight Developments properties?",
-    "a": "Starlight Developments properties on DealFinder start from EGP 17,640,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a Starlight Developments property?",
-    "a": "Browse Starlight Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "متى تأسست ستارلايت للتطوير العقاري؟",
-    "a": "تأسست ستارلايت للتطوير العقاري عام 2015 وهي شركة تطوير عقاري مصرية."
-   },
-   {
-    "q": "من يقود شركة ستارلايت للتطوير العقاري؟",
-    "a": "يقود شركة ستارلايت للتطوير العقاري شريف أبو طالب.."
-   },
-   {
-    "q": "كم عدد مشاريع ستارلايت للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك ستارلايت للتطوير العقاري 4 مشاريع مدرجة على DealFinder، مع 20 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "ما هي أبرز مشاريع ستارلايت للتطوير العقاري؟",
-    "a": "تشمل أبرز مشاريع ستارلايت للتطوير العقاري على DealFinder: Urbn K، Katameya Creeks، See The Sea."
-   },
-   {
-    "q": "أين تطوّر ستارلايت للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر ستارلايت للتطوير العقاري مشاريعها في القاهرة الجديدة، رأس الحكمة."
-   },
-   {
-    "q": "ما هي أسعار عقارات ستارلايت للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات ستارلايت للتطوير العقاري على DealFinder من 17,640,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من ستارلايت للتطوير العقاري؟",
-    "a": "تصفح قوائم ستارلايت للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "Starlight Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "ستارلايت للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "Explore 20 properties from Starlight Developments across 4 projects. Compare prices, payment plans and request a callback on DealFinder.",
-  "meta_description_ar": "استكشف 20 عقاراً من ستارلايت للتطوير العقاري ضمن 4 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
  },
  {
   "nawy_id": 9095314955,
@@ -8897,6 +8897,73 @@
   "meta_title_ar": "تاون رايترز — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Explore 11 properties from Town Writers across 5 projects. Compare prices, payment plans and request a callback on DealFinder.",
   "meta_description_ar": "استكشف 11 عقاراً من تاون رايترز ضمن 5 مشروعاً. قارن الأسعار وخطط السداد واطلب اتصالاً على DealFinder."
+ },
+ {
+  "nawy_id": 150,
+  "name": "VAI Developments",
+  "name_ar": "فيا للتطوير العقاري",
+  "slug": "150-vai-developments",
+  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/150/high.webp",
+  "min_price": 9377680,
+  "compounds_count": 3,
+  "properties_count": 20,
+  "established_year": null,
+  "areas": [
+   "New Capital City"
+  ],
+  "areas_ar": [
+   "العاصمة الإدارية الجديدة"
+  ],
+  "about": "VAI Developments is an Egyptian real estate developer. It currently has 0 properties for sale across 2 projects in New Capital City on DealFinder. Prices start from EGP 3,100,000.",
+  "about_ar": "فيا للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 0 عقاراً للبيع ضمن 2 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 3,100,000 جنيه.",
+  "faqs": [
+   {
+    "q": "Who leads VAI Developments?",
+    "a": "VAI Developments is led by Shehab El Mahdy."
+   },
+   {
+    "q": "How many projects does VAI Developments have on DealFinder?",
+    "a": "VAI Developments has 2 projects listed on DealFinder with 0 available properties for sale."
+   },
+   {
+    "q": "Where does VAI Developments build in Egypt?",
+    "a": "VAI Developments develops projects in New Capital City."
+   },
+   {
+    "q": "What is the price of VAI Developments properties?",
+    "a": "VAI Developments properties on DealFinder start from EGP 3,100,000. Prices vary by project, unit type and payment plan."
+   },
+   {
+    "q": "How can I buy a VAI Developments property?",
+    "a": "Browse VAI Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
+   }
+  ],
+  "faqs_ar": [
+   {
+    "q": "من يقود شركة فيا للتطوير العقاري؟",
+    "a": "يقود شركة فيا للتطوير العقاري Shehab El Mahdy."
+   },
+   {
+    "q": "كم عدد مشاريع فيا للتطوير العقاري على DealFinder؟",
+    "a": "تمتلك فيا للتطوير العقاري 2 مشاريع مدرجة على DealFinder، مع 0 عقاراً متاحاً للبيع."
+   },
+   {
+    "q": "أين تطوّر فيا للتطوير العقاري مشاريعها في مصر؟",
+    "a": "تطوّر فيا للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
+   },
+   {
+    "q": "ما هي أسعار عقارات فيا للتطوير العقاري؟",
+    "a": "تبدأ أسعار عقارات فيا للتطوير العقاري على DealFinder من 3,100,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
+   },
+   {
+    "q": "كيف يمكنني شراء عقار من فيا للتطوير العقاري؟",
+    "a": "تصفح قوائم فيا للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
+   }
+  ],
+  "meta_title": "VAI Developments — Projects & Properties for Sale | DealFinder",
+  "meta_title_ar": "فيا للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
+  "meta_description": "VAI Developments developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
+  "meta_description_ar": "صفحة فيا للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
  },
  {
   "nawy_id": 293,
@@ -12656,6 +12723,32 @@
   "min_price": 11000000,
   "compounds_count": 1,
   "properties_count": 1
+ },
+ {
+  "nawy_id": 9034255770,
+  "name": "Dolmen Developments",
+  "name_ar": "دولمن للتطوير العقاري",
+  "slug": "9034255770-dolmen-developments",
+  "logo_url": null,
+  "min_price": 8000000,
+  "compounds_count": 1,
+  "properties_count": 1,
+  "established_year": null,
+  "areas": [
+   "New Cairo"
+  ],
+  "areas_ar": [
+   "القاهرة الجديدة"
+  ],
+  "about": "Dolmen Developments is an Egyptian real estate developer active in New Cairo. Its SOTO Residence launch on the Mohamed Naguib Axis is co-developed with TOROG Developments on land allocated by the New Urban Communities Authority.",
+  "about_ar": "دولمن للتطوير العقاري شركة تطوير عقاري مصرية تعمل في القاهرة الجديدة. مشروعها سوتو ريزيدنس على محور محمد نجيب بالشراكة مع توروج للتطوير العقاري على أرض من هيئة المجتمعات العمرانية الجديدة.",
+  "faqs": [],
+  "faqs_ar": [],
+  "meta_title": "Dolmen Developments — Projects & Prices in Egypt | DealFinder",
+  "meta_title_ar": "دولمن للتطوير العقاري — المشاريع والأسعار في مصر | DealFinder",
+  "meta_description": "Dolmen Developments is an Egyptian real estate developer active in New Cairo. Its SOTO Residence launch on the Mohamed Naguib Axis is co-developed with TOR",
+  "meta_description_ar": "دولمن للتطوير العقاري شركة تطوير عقاري مصرية تعمل في القاهرة الجديدة. مشروعها سوتو ريزيدنس على محور محمد نجيب بالشراكة مع توروج للتطوير العقاري على أرض من ",
+  "_source": "researched"
  },
  {
   "nawy_id": 325,
@@ -17132,73 +17225,6 @@
   "meta_title_ar": "امازون هولدينج للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
   "meta_description": "Amazon Holding developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
   "meta_description_ar": "صفحة امازون هولدينج للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
- },
- {
-  "nawy_id": 150,
-  "name": "VAI Developments",
-  "name_ar": "فيا للتطوير العقاري",
-  "slug": "150-vai-developments",
-  "logo_url": "https://prod-images.nawy.com/processed/developer/logo_image/150/high.webp",
-  "min_price": 3100000,
-  "compounds_count": 2,
-  "properties_count": 0,
-  "established_year": null,
-  "areas": [
-   "New Capital City"
-  ],
-  "areas_ar": [
-   "العاصمة الإدارية الجديدة"
-  ],
-  "about": "VAI Developments is an Egyptian real estate developer. It currently has 0 properties for sale across 2 projects in New Capital City on DealFinder. Prices start from EGP 3,100,000.",
-  "about_ar": "فيا للتطوير العقاري هي شركة تطوير عقاري مصرية. تمتلك حالياً 0 عقاراً للبيع ضمن 2 مشاريع في العاصمة الإدارية الجديدة على DealFinder. تبدأ الأسعار من 3,100,000 جنيه.",
-  "faqs": [
-   {
-    "q": "Who leads VAI Developments?",
-    "a": "VAI Developments is led by Shehab El Mahdy."
-   },
-   {
-    "q": "How many projects does VAI Developments have on DealFinder?",
-    "a": "VAI Developments has 2 projects listed on DealFinder with 0 available properties for sale."
-   },
-   {
-    "q": "Where does VAI Developments build in Egypt?",
-    "a": "VAI Developments develops projects in New Capital City."
-   },
-   {
-    "q": "What is the price of VAI Developments properties?",
-    "a": "VAI Developments properties on DealFinder start from EGP 3,100,000. Prices vary by project, unit type and payment plan."
-   },
-   {
-    "q": "How can I buy a VAI Developments property?",
-    "a": "Browse VAI Developments's listings on DealFinder, compare prices and payment plans, then request a callback — our team handles viewings and booking from start to finish."
-   }
-  ],
-  "faqs_ar": [
-   {
-    "q": "من يقود شركة فيا للتطوير العقاري؟",
-    "a": "يقود شركة فيا للتطوير العقاري Shehab El Mahdy."
-   },
-   {
-    "q": "كم عدد مشاريع فيا للتطوير العقاري على DealFinder؟",
-    "a": "تمتلك فيا للتطوير العقاري 2 مشاريع مدرجة على DealFinder، مع 0 عقاراً متاحاً للبيع."
-   },
-   {
-    "q": "أين تطوّر فيا للتطوير العقاري مشاريعها في مصر؟",
-    "a": "تطوّر فيا للتطوير العقاري مشاريعها في العاصمة الإدارية الجديدة."
-   },
-   {
-    "q": "ما هي أسعار عقارات فيا للتطوير العقاري؟",
-    "a": "تبدأ أسعار عقارات فيا للتطوير العقاري على DealFinder من 3,100,000 جنيه. تختلف الأسعار حسب المشروع ونوع الوحدة وخطة السداد."
-   },
-   {
-    "q": "كيف يمكنني شراء عقار من فيا للتطوير العقاري؟",
-    "a": "تصفح قوائم فيا للتطوير العقاري على DealFinder، قارن الأسعار وخطط السداد، ثم اطلب اتصالاً — يتولى فريقنا المعاينات وإتمام الحجز من البداية حتى النهاية."
-   }
-  ],
-  "meta_title": "VAI Developments — Projects & Properties for Sale | DealFinder",
-  "meta_title_ar": "فيا للتطوير العقاري — مشاريع وعقارات للبيع | DealFinder",
-  "meta_description": "VAI Developments developer profile on DealFinder. Register your interest for upcoming projects and new launches.",
-  "meta_description_ar": "صفحة فيا للتطوير العقاري على DealFinder. سجّل اهتمامك للمشاريع القادمة والإطلاقات الجديدة."
  },
  {
   "nawy_id": 153,
@@ -32225,31 +32251,5 @@
   "meta_title_ar": "إي جي ماستر جروب | شركة تطوير عقاري مصرية",
   "meta_description": "EG Master Group is an Egyptian developer founded in 2015, building commercial malls in the New Administrative Capital and resort projects at Ras Sudr on the Red Sea coast.",
   "meta_description_ar": "إي جي ماستر جروب شركة تطوير عقاري مصرية تأسست عام 2015، تنفّذ مولات تجارية بالعاصمة الإدارية الجديدة ومنتجعات ساحلية في رأس سدر على البحر الأحمر."
- },
- {
-  "nawy_id": 9034255770,
-  "name": "Dolmen Developments",
-  "name_ar": "دولمن للتطوير العقاري",
-  "slug": "9034255770-dolmen-developments",
-  "logo_url": null,
-  "min_price": null,
-  "compounds_count": null,
-  "properties_count": null,
-  "established_year": null,
-  "areas": [
-   "New Cairo"
-  ],
-  "areas_ar": [
-   "القاهرة الجديدة"
-  ],
-  "about": "Dolmen Developments is an Egyptian real estate developer active in New Cairo. Its SOTO Residence launch on the Mohamed Naguib Axis is co-developed with TOROG Developments on land allocated by the New Urban Communities Authority.",
-  "about_ar": "دولمن للتطوير العقاري شركة تطوير عقاري مصرية تعمل في القاهرة الجديدة. مشروعها سوتو ريزيدنس على محور محمد نجيب بالشراكة مع توروج للتطوير العقاري على أرض من هيئة المجتمعات العمرانية الجديدة.",
-  "faqs": [],
-  "faqs_ar": [],
-  "meta_title": "Dolmen Developments — Projects & Prices in Egypt | DealFinder",
-  "meta_title_ar": "دولمن للتطوير العقاري — المشاريع والأسعار في مصر | DealFinder",
-  "meta_description": "Dolmen Developments is an Egyptian real estate developer active in New Cairo. Its SOTO Residence launch on the Mohamed Naguib Axis is co-developed with TOR",
-  "meta_description_ar": "دولمن للتطوير العقاري شركة تطوير عقاري مصرية تعمل في القاهرة الجديدة. مشروعها سوتو ريزيدنس على محور محمد نجيب بالشراكة مع توروج للتطوير العقاري على أرض من ",
-  "_source": "researched"
  }
 ]

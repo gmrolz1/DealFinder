@@ -6,7 +6,7 @@ const SITE =
 export default function robots(): MetadataRoute.Robots {
   // /api is disallowed so crawlers never hit /api/go (lead redirects).
   // AdsBot-Google gets its own rule — it ignores the generic "*" group.
-  const disallow = ["/api/", "/dashboard"];
+  const disallow = ["/api/", "/dashboard", "/design", "/ar/design"];
   return {
     rules: [
       { userAgent: "*", allow: "/", disallow },

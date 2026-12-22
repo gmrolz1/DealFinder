@@ -43,6 +43,8 @@ export function passwordMatches(input: string): boolean {
 
 /** Server-component guard — call at the top of every /dashboard page. */
 export async function requireAdmin(): Promise<void> {
+  // Local development opens without a password. The live site always asks.
+  if (process.env.NODE_ENV !== "production") return;
   const jar = await cookies();
   if (!verifyAdminToken(jar.get(COOKIE_ADMIN)?.value)) {
     redirect("/dashboard/login");

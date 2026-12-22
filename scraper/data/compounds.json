@@ -121,7 +121,7 @@
    "تاون هاوس",
    "شقة"
   ],
-  "min_price": 6650000,
+  "min_price": 6540000,
   "ready_by": 20300101
  },
  {
@@ -137,20 +137,18 @@
   "subtitle": "Discover Marakez's Properties in 6th settlement – With Financing Up to 8 Years",
   "subtitle_ar": "اكتشف عقارات مراكز للتطوير العقاري في التجمع السادس – مع اقساط تصل إلى 8",
   "property_types": [
-   "Villa",
+   "Twinhouse",
    "Apartment",
-   "Duplex",
-   "Penthouse",
+   "Villa",
    "Townhouse",
-   "Twinhouse"
+   "Duplex"
   ],
   "property_types_ar": [
-   "فيلا",
+   "توين هاوس",
    "شقة",
-   "دوبلكس",
-   "بنتهاوس",
+   "فيلا",
    "تاون هاوس",
-   "توين هاوس"
+   "دوبلكس"
   ],
   "min_price": 8464000,
   "ready_by": 20300130
@@ -462,7 +460,7 @@
    "تاون هاوس",
    "فيلا"
   ],
-  "min_price": 6842600,
+  "min_price": 6892600,
   "ready_by": 20280930
  },
  {
@@ -545,19 +543,15 @@
   "subtitle_ar": "اكتشف عقارات مراكز للتطوير العقاري في رأس الحكمة – مع اقساط تصل إلى 5",
   "property_types": [
    "Villa",
-   "Duplex",
-   "Penthouse",
-   "Chalet",
+   "Twinhouse",
    "Townhouse",
-   "Twinhouse"
+   "Chalet"
   ],
   "property_types_ar": [
    "فيلا",
-   "دوبلكس",
-   "بنتهاوس",
-   "شاليه",
+   "توين هاوس",
    "تاون هاوس",
-   "توين هاوس"
+   "شاليه"
   ],
   "min_price": 22176000,
   "ready_by": 20280130
@@ -932,12 +926,16 @@
   "property_types": [
    "Villa",
    "Townhouse",
-   "Apartment"
+   "Apartment",
+   "Family House",
+   "Penthouse"
   ],
   "property_types_ar": [
    "فيلا",
    "تاون هاوس",
-   "شقة"
+   "شقة",
+   "Family House",
+   "بنتهاوس"
   ],
   "min_price": 14707000,
   "ready_by": 20270930
@@ -1397,7 +1395,7 @@
    "لوفت",
    "كابينة"
   ],
-  "min_price": 14497000,
+  "min_price": 15011000,
   "ready_by": 20290630
  },
  {
@@ -1812,7 +1810,7 @@
   "property_types_ar": [
    "شقة"
   ],
-  "min_price": 18123000,
+  "min_price": 18772000,
   "ready_by": 20290630
  },
  {
@@ -3335,7 +3333,7 @@
    "شقة",
    "دوبلكس"
   ],
-  "min_price": 29235000,
+  "min_price": 23094000,
   "ready_by": 20260630
  },
  {
@@ -4143,20 +4141,18 @@
   "subtitle": "Discover Akam Alrajhi Developments's Properties in Al Dabaa – With Financing Up to 10 Years",
   "subtitle_ar": "اكتشف عقارات اكام الراجحي للتطوير العقاري في الضبعة – مع اقساط تصل إلى 10",
   "property_types": [
-   "Villa",
-   "Apartment",
    "Chalet",
-   "Townhouse",
-   "Twinhouse"
+   "Service Apartment",
+   "Villa",
+   "Townhouse"
   ],
   "property_types_ar": [
-   "فيلا",
-   "شقة",
    "شاليه",
-   "تاون هاوس",
-   "توين هاوس"
+   "Service Apartment",
+   "فيلا",
+   "تاون هاوس"
   ],
-  "min_price": 5630000,
+  "min_price": 9262500,
   "ready_by": null
  },
  {
@@ -4618,17 +4614,19 @@
   "subtitle_ar": "اكتشف عقارات شركة كيان للتطوير العقاري في حدائق اكتوبر – مع اقساط تصل إلى 12",
   "property_types": [
    "Apartment",
-   "Duplex",
+   "Family House",
    "Triplex",
-   "Penthouse"
+   "Penthouse",
+   "Duplex"
   ],
   "property_types_ar": [
    "شقة",
-   "دوبلكس",
+   "Family House",
    "Triplex",
-   "بنتهاوس"
+   "بنتهاوس",
+   "دوبلكس"
   ],
-  "min_price": 3990000,
+  "min_price": 3914266.66666666,
   "ready_by": null
  },
  {
@@ -4931,13 +4929,15 @@
    "Chalet",
    "Villa",
    "Twinhouse",
-   "Penthouse"
+   "Penthouse",
+   "Cabin"
   ],
   "property_types_ar": [
    "شاليه",
    "فيلا",
    "توين هاوس",
-   "بنتهاوس"
+   "بنتهاوس",
+   "كابينة"
   ],
   "min_price": 18684000,
   "ready_by": 20290630
@@ -5345,13 +5345,15 @@
   "subtitle_ar": "اكتشف عقارات تطوير مصر في الضبعة – مع اقساط تصل إلى 8",
   "property_types": [
    "Villa",
-   "Twinhouse"
+   "Twinhouse",
+   "Chalet"
   ],
   "property_types_ar": [
    "فيلا",
-   "توين هاوس"
+   "توين هاوس",
+   "شاليه"
   ],
-  "min_price": 48581000,
+  "min_price": 10238000,
   "ready_by": 20280630
  },
  {
@@ -5460,13 +5462,19 @@
   "subtitle_ar": "اكتشف عقارات ماونتن فيو في القاهرة الجديدة – مع اقساط تصل إلى 6",
   "property_types": [
    "Apartment",
-   "Duplex"
+   "I Villa Roof",
+   "I Villa Garden",
+   "Millennial",
+   "Garden Apartment"
   ],
   "property_types_ar": [
    "شقة",
-   "دوبلكس"
+   "I Villa Roof",
+   "I Villa Garden",
+   "Millennial",
+   "Garden Apartment"
   ],
-  "min_price": 0,
+  "min_price": 7002846,
   "ready_by": null
  },
  {
@@ -7189,7 +7197,7 @@
    "توين هاوس",
    "تاون هاوس"
   ],
-  "min_price": 4379178.763733483,
+  "min_price": 3375000,
   "ready_by": 20300430
  },
  {
@@ -7850,13 +7858,15 @@
    "Apartment",
    "Penthouse",
    "Town House",
-   "Townhouse"
+   "Townhouse",
+   "Villa"
   ],
   "property_types_ar": [
    "شقة",
    "بنتهاوس",
    "Town House",
-   "تاون هاوس"
+   "تاون هاوس",
+   "فيلا"
   ],
   "min_price": 14963000,
   "ready_by": 20280630
@@ -8297,17 +8307,19 @@
   "subtitle_ar": "اكتشف عقارات ماونتن فيو في المستثمرين الشمالية – مع اقساط تصل إلى 7",
   "property_types": [
    "Villa",
-   "Apartment",
-   "Duplex",
+   "I Villa Roof",
+   "I Villa Garden",
+   "Millennial",
    "Townhouse"
   ],
   "property_types_ar": [
    "فيلا",
-   "شقة",
-   "دوبلكس",
+   "I Villa Roof",
+   "I Villa Garden",
+   "Millennial",
    "تاون هاوس"
   ],
-  "min_price": 0,
+  "min_price": 17415570.32,
   "ready_by": 20270228
  },
  {
@@ -11002,12 +11014,10 @@
   "subtitle_ar": "اكتشف عقارات الكارمه للتطوير العقاري في الشيخ زايد – مع اقساط تصل إلى 9",
   "property_types": [
    "Apartment",
-   "Studio",
    "Penthouse"
   ],
   "property_types_ar": [
    "شقة",
-   "ستوديو",
    "بنتهاوس"
   ],
   "min_price": 7630000,
@@ -12752,15 +12762,15 @@
   "subtitle": "Discover Madinet Masr's Properties in New Cairo – With Financing Up to 12 Years",
   "subtitle_ar": "اكتشف عقارات مدينة مصر في القاهرة الجديدة – مع اقساط تصل إلى 12",
   "property_types": [
-   "Townhouse",
    "Apartment",
+   "Townhouse",
    "Villa",
    "Penthouse",
    "Duplex"
   ],
   "property_types_ar": [
-   "تاون هاوس",
    "شقة",
+   "تاون هاوس",
    "فيلا",
    "بنتهاوس",
    "دوبلكس"
@@ -13077,13 +13087,15 @@
   "subtitle_ar": "اكتشف عقارات بالم هيلز للتطوير العقاري في الإسكندرية – مع اقساط تصل إلى 10",
   "property_types": [
    "Townhouse",
-   "Apartment"
+   "Apartment",
+   "Town House"
   ],
   "property_types_ar": [
    "تاون هاوس",
-   "شقة"
+   "شقة",
+   "Town House"
   ],
-  "min_price": 11122000,
+  "min_price": 11516000,
   "ready_by": 20300630
  },
  {
@@ -15069,7 +15081,7 @@
   "property_types_ar": [
    "بنتهاوس"
   ],
-  "min_price": 24970000,
+  "min_price": 25855000,
   "ready_by": 20300630
  },
  {
@@ -16975,12 +16987,14 @@
   "property_types": [
    "Apartment",
    "Penthouse",
-   "Townhouse"
+   "Townhouse",
+   "Duplex"
   ],
   "property_types_ar": [
    "شقة",
    "بنتهاوس",
-   "تاون هاوس"
+   "تاون هاوس",
+   "دوبلكس"
   ],
   "min_price": 11637890.77,
   "ready_by": 20280505
@@ -18063,7 +18077,7 @@
   "property_types_ar": [
    "توين هاوس"
   ],
-  "min_price": 37476476,
+  "min_price": 37476475.89,
   "ready_by": 20260430
  },
  {
@@ -18556,7 +18570,7 @@
    "محل تجاري",
    "Administrative"
   ],
-  "min_price": 3116000,
+  "min_price": 2871090,
   "ready_by": 20271031
  },
  {
@@ -19440,7 +19454,7 @@
    "تاون هاوس",
    "فيلا"
   ],
-  "min_price": 13237120,
+  "min_price": 13526940,
   "ready_by": 20300505
  },
  {
@@ -19628,7 +19642,7 @@
    "تاون هاوس",
    "فيلا"
   ],
-  "min_price": 24402955,
+  "min_price": 24315238.74,
   "ready_by": 20260830
  },
  {
@@ -21926,7 +21940,7 @@
    "شقة",
    "دوبلكس"
   ],
-  "min_price": 4726000,
+  "min_price": 4364100,
   "ready_by": 20300130
  },
  {
@@ -21964,13 +21978,15 @@
   "subtitle_ar": "اكتشف عقارات ذا واترواي ديفلوبمنتس في اللوتس – مع اقساط تصل إلى 9",
   "property_types": [
    "Apartment",
-   "Duplex"
+   "Duplex",
+   "Studio"
   ],
   "property_types_ar": [
    "شقة",
-   "دوبلكس"
+   "دوبلكس",
+   "ستوديو"
   ],
-  "min_price": 22251000,
+  "min_price": 7520000,
   "ready_by": 20280330
  },
  {
@@ -22506,11 +22522,17 @@
   "subtitle_ar": "اكتشف عقارات ماونتن فيو في سيدي عبد الرحمن – مع اقساط تصل إلى 9",
   "property_types": [
    "Cabin",
-   "One Story"
+   "One Story",
+   "Town House",
+   "Beach House",
+   "Chalet"
   ],
   "property_types_ar": [
    "كابينة",
-   "One Story"
+   "One Story",
+   "Town House",
+   "Beach House",
+   "شاليه"
   ],
   "min_price": 9891897,
   "ready_by": 20290210
@@ -23307,15 +23329,17 @@
    "Townhouse",
    "Duplex",
    "Apartment",
-   "Twinhouse"
+   "Twinhouse",
+   "Villa"
   ],
   "property_types_ar": [
    "تاون هاوس",
    "دوبلكس",
    "شقة",
-   "توين هاوس"
+   "توين هاوس",
+   "فيلا"
   ],
-  "min_price": 13462000,
+  "min_price": 12115800,
   "ready_by": 20290130
  },
  {
@@ -24306,11 +24330,13 @@
   "subtitle_ar": "اكتشف عقارات الاسكان و التعمير العقاري في الشويفات – مع اقساط تصل إلى 8",
   "property_types": [
    "Chalet",
-   "Duplex"
+   "Duplex",
+   "Apartment"
   ],
   "property_types_ar": [
    "شاليه",
-   "دوبلكس"
+   "دوبلكس",
+   "شقة"
   ],
   "min_price": 10336200,
   "ready_by": 20280401
@@ -24431,7 +24457,7 @@
    "دوبلكس",
    "تاون هاوس"
   ],
-  "min_price": 7080765,
+  "min_price": 1456565,
   "ready_by": 20290401
  },
  {
@@ -24577,7 +24603,7 @@
    "دوبلكس",
    "بنتهاوس"
   ],
-  "min_price": 5264770,
+  "min_price": 4150000,
   "ready_by": 20280831
  },
  {
@@ -25263,7 +25289,7 @@
    "شقة",
    "بنتهاوس"
   ],
-  "min_price": 3655000,
+  "min_price": 3622000,
   "ready_by": 20261230
  },
  {
@@ -26796,7 +26822,8 @@
    "Medical",
    "Retail",
    "Administrative",
-   "Villa"
+   "Villa",
+   "Service Apartment"
   ],
   "property_types_ar": [
    "شقة",
@@ -26806,7 +26833,8 @@
    "Medical",
    "محل تجاري",
    "Administrative",
-   "فيلا"
+   "فيلا",
+   "Service Apartment"
   ],
   "min_price": 5085304,
   "ready_by": 20290101
@@ -28408,11 +28436,13 @@
   "subtitle_ar": "اكتشف عقارات الاسكان و التعمير العقاري في مدينة المستقبل",
   "property_types": [
    "Apartment",
-   "Townhouse"
+   "Townhouse",
+   "Town House"
   ],
   "property_types_ar": [
    "شقة",
-   "تاون هاوس"
+   "تاون هاوس",
+   "Town House"
   ],
   "min_price": 4546734,
   "ready_by": null
@@ -30919,12 +30949,14 @@
   "subtitle": "Discover Kayan Real Estate's Properties in 6th of October City",
   "subtitle_ar": "اكتشف عقارات شركة كيان للتطوير العقاري في مدينة السادس من أكتوبر",
   "property_types": [
-   "Retail"
+   "Retail",
+   "Administrative"
   ],
   "property_types_ar": [
-   "محل تجاري"
+   "محل تجاري",
+   "Administrative"
   ],
-  "min_price": 4761900,
+  "min_price": 4358592,
   "ready_by": null
  },
  {
@@ -31367,7 +31399,7 @@
   "property_types_ar": [
    "شقة"
   ],
-  "min_price": 6830246,
+  "min_price": 6193536,
   "ready_by": null
  },
  {
@@ -31390,7 +31422,7 @@
    "شقة",
    "دوبلكس"
   ],
-  "min_price": 5250000,
+  "min_price": 4800000,
   "ready_by": null
  },
  {
@@ -31482,7 +31514,7 @@
    "توين هاوس",
    "فيلا"
   ],
-  "min_price": 19470000,
+  "min_price": 22000000,
   "ready_by": null
  },
  {
@@ -31595,7 +31627,7 @@
   "property_types_ar": [
    "شقة"
   ],
-  "min_price": 2579661,
+  "min_price": 1536331.52933333,
   "ready_by": null
  },
  {
@@ -31616,7 +31648,7 @@
   "property_types_ar": [
    "شقة"
   ],
-  "min_price": 5763860,
+  "min_price": 1855000,
   "ready_by": null
  },
  {
@@ -31632,12 +31664,14 @@
   "subtitle": "commercial · 4 units on PropertyHub",
   "subtitle_ar": "اكتشف عقارات شركة كيان للتطوير العقاري في مدينة السادس من أكتوبر",
   "property_types": [
-   "Medical"
+   "Medical",
+   "Retail"
   ],
   "property_types_ar": [
-   "Medical"
+   "Medical",
+   "محل تجاري"
   ],
-  "min_price": 2891000,
+  "min_price": 1270080,
   "ready_by": null
  },
  {
@@ -31662,7 +31696,7 @@
    "Medical",
    "Administrative"
   ],
-  "min_price": 5746000,
+  "min_price": 4424625,
   "ready_by": null
  },
  {
@@ -31815,7 +31849,7 @@
   "property_types_ar": [
    "محل تجاري"
   ],
-  "min_price": 1852200,
+  "min_price": 1552320,
   "ready_by": null
  },
  {
@@ -31951,7 +31985,7 @@
   "property_types_ar": [
    "شقة"
   ],
-  "min_price": 3961782,
+  "min_price": 3640890,
   "ready_by": null
  },
  {
@@ -31997,7 +32031,74 @@
   "property_types_ar": [
    "شقة"
   ],
-  "min_price": 4400000,
+  "min_price": 8000000,
+  "ready_by": null
+ },
+ {
+  "nawy_id": 9070251003,
+  "name": "Katameya Forty",
+  "name_ar": "قطامية فورتي",
+  "slug": "9070251003-katameya-forty",
+  "area_nawy_id": 5,
+  "developer_nawy_id": 75,
+  "lng": null,
+  "lat": null,
+  "image_url": null,
+  "subtitle": "New launch · fully finished with ACs + smart home · avg 125K EGP/m² · EOI 250K for Friends & Family pricing",
+  "subtitle_ar": "اكتشف عقارات ستارلايت للتطوير العقاري في القاهرة الجديدة",
+  "property_types": [
+   "Apartment"
+  ],
+  "property_types_ar": [
+   "شقة"
+  ],
+  "min_price": 10000000,
+  "ready_by": null
+ },
+ {
+  "nawy_id": 9232332221,
+  "name": "Gems",
+  "name_ar": null,
+  "slug": "9232332221-gems",
+  "area_nawy_id": 12,
+  "developer_nawy_id": 150,
+  "lng": null,
+  "lat": null,
+  "image_url": "https://files.propertyhub.site/project-thumbnail/25qqcyai39mnqgosljut.webp",
+  "subtitle": "Discover VAI Developments's Properties in 6th of October City",
+  "subtitle_ar": "اكتشف عقارات فيا للتطوير العقاري في مدينة السادس من أكتوبر",
+  "property_types": [
+   "Twinhouse",
+   "Townhouse"
+  ],
+  "property_types_ar": [
+   "توين هاوس",
+   "تاون هاوس"
+  ],
+  "min_price": 9377680,
+  "ready_by": null
+ },
+ {
+  "nawy_id": 9274768638,
+  "name": "Al Alamein Towers",
+  "name_ar": null,
+  "slug": "9274768638-al-alamein-towers",
+  "area_nawy_id": 32,
+  "developer_nawy_id": 74,
+  "lng": null,
+  "lat": null,
+  "image_url": "https://files.propertyhub.site/project-thumbnail/al_alamein_towers.webp",
+  "subtitle": "2 units on PropertyHub",
+  "subtitle_ar": "اكتشف عقارات سيتي إيدج للتطوير العقاري في الساحل الشمالي",
+  "property_types": [
+   "Apartment",
+   "Duplex"
+  ],
+  "property_types_ar": [
+   "شقة",
+   "دوبلكس"
+  ],
+  "min_price": 43387000,
   "ready_by": null
  }
 ]

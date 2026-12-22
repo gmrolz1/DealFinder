@@ -5,7 +5,7 @@
   "name_ar": "الشيخ زايد الجديدة",
   "image_url": null,
   "compounds_count": 53,
-  "properties_count": 2445,
+  "properties_count": 2621,
   "slug": "new-zayed"
  },
  {
@@ -14,7 +14,7 @@
   "name_ar": "التجمع السادس",
   "image_url": null,
   "compounds_count": 46,
-  "properties_count": 2031,
+  "properties_count": 2228,
   "slug": "6th-settlement"
  },
  {
@@ -23,7 +23,7 @@
   "name_ar": "مدينة المستقبل",
   "image_url": null,
   "compounds_count": 52,
-  "properties_count": 2085,
+  "properties_count": 2356,
   "slug": "mostakbal-city"
  },
  {
@@ -31,8 +31,8 @@
   "name": "New Cairo",
   "name_ar": "القاهرة الجديدة",
   "image_url": null,
-  "compounds_count": 266,
-  "properties_count": 5618,
+  "compounds_count": 268,
+  "properties_count": 5834,
   "slug": "new-cairo"
  },
  {
@@ -40,8 +40,8 @@
   "name": "6th of October City",
   "name_ar": "مدينة السادس من أكتوبر",
   "image_url": null,
-  "compounds_count": 123,
-  "properties_count": 2717,
+  "compounds_count": 124,
+  "properties_count": 2849,
   "slug": "6th-of-october-city"
  },
  {
@@ -50,7 +50,7 @@
   "name_ar": "الشيخ زايد",
   "image_url": null,
   "compounds_count": 76,
-  "properties_count": 1143,
+  "properties_count": 1146,
   "slug": "el-sheikh-zayed"
  },
  {
@@ -59,7 +59,7 @@
   "name_ar": "حدائق اكتوبر",
   "image_url": null,
   "compounds_count": 39,
-  "properties_count": 2251,
+  "properties_count": 2511,
   "slug": "october-gardens"
  },
  {
@@ -68,7 +68,7 @@
   "name_ar": "رأس الحكمة",
   "image_url": null,
   "compounds_count": 130,
-  "properties_count": 3836,
+  "properties_count": 4147,
   "slug": "ras-el-hekma"
  },
  {
@@ -77,7 +77,7 @@
   "name_ar": "سيدي حنيش",
   "image_url": null,
   "compounds_count": 19,
-  "properties_count": 77,
+  "properties_count": 84,
   "slug": "sidi-heneish"
  },
  {
@@ -86,7 +86,7 @@
   "name_ar": "الضبعة",
   "image_url": null,
   "compounds_count": 22,
-  "properties_count": 589,
+  "properties_count": 825,
   "slug": "al-dabaa"
  },
  {
@@ -95,7 +95,7 @@
   "name_ar": "هيليوبوليس الجديدة",
   "image_url": null,
   "compounds_count": 11,
-  "properties_count": 1192,
+  "properties_count": 1280,
   "slug": "new-heliopolis"
  },
  {
@@ -104,7 +104,7 @@
   "name_ar": "سيدي عبد الرحمن",
   "image_url": null,
   "compounds_count": 33,
-  "properties_count": 661,
+  "properties_count": 786,
   "slug": "sidi-abdel-rahman"
  },
  {
@@ -140,7 +140,7 @@
   "name_ar": "جولدن سكوير",
   "image_url": null,
   "compounds_count": 13,
-  "properties_count": 163,
+  "properties_count": 169,
   "slug": "golden-square"
  },
  {
@@ -158,7 +158,7 @@
   "name_ar": "العاصمة الإدارية الجديدة",
   "image_url": null,
   "compounds_count": 165,
-  "properties_count": 5668,
+  "properties_count": 5885,
   "slug": "new-capital-city"
  },
  {
@@ -175,8 +175,8 @@
   "name": "North Coast-Sahel",
   "name_ar": "الساحل الشمالي",
   "image_url": null,
-  "compounds_count": 14,
-  "properties_count": 1497,
+  "compounds_count": 15,
+  "properties_count": 1631,
   "slug": "north-coast-sahel"
  },
  {
@@ -203,7 +203,7 @@
   "name_ar": "المستثمرين الشمالية",
   "image_url": null,
   "compounds_count": 20,
-  "properties_count": 95,
+  "properties_count": 179,
   "slug": "north-investors"
  },
  {
@@ -230,7 +230,7 @@
   "name_ar": "سوماباي",
   "image_url": null,
   "compounds_count": 23,
-  "properties_count": 270,
+  "properties_count": 271,
   "slug": "somabay"
  },
  {
@@ -293,7 +293,7 @@
   "name_ar": "الإسكندرية",
   "image_url": null,
   "compounds_count": 2,
-  "properties_count": 183,
+  "properties_count": 184,
   "slug": "alexandria"
  },
  {
@@ -311,7 +311,7 @@
   "name_ar": "اللوتس",
   "image_url": null,
   "compounds_count": 10,
-  "properties_count": 232,
+  "properties_count": 237,
   "slug": "el-lotus"
  },
  {
@@ -365,7 +365,7 @@
   "name_ar": "الشويفات",
   "image_url": null,
   "compounds_count": 3,
-  "properties_count": 44,
+  "properties_count": 45,
   "slug": "el-choueifat"
  },
  {
@@ -437,7 +437,7 @@
   "name_ar": null,
   "image_url": null,
   "compounds_count": 4,
-  "properties_count": 88,
+  "properties_count": 141,
   "slug": "9018846787-obour-city"
  }
 ]

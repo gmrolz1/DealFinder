@@ -32,7 +32,7 @@ export function ChatTrigger({
           e.stopPropagation();
           setOpen(true);
         }}
-        className={`group inline-flex items-center justify-center gap-1.5 bg-ink text-paper text-[11px] font-bold uppercase tracking-[0.06em] transition hover:bg-paper hover:text-ink border border-ink ${padding} ${className}`}
+        className={`group inline-flex items-center justify-center gap-1.5 bg-ink text-paper text-[11px] font-bold uppercase tracking-[0.06em] transition hover:bg-paper hover:text-ink border border-data ${padding} ${className}`}
       >
         <span
           className="inline-block h-1.5 w-1.5 bg-green-400 group-hover:bg-ink"

@@ -8,12 +8,11 @@
 // always reflect the page you're actually on.
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useSyncExternalStore } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { useCallback, useEffect, useLayoutEffect, useRef, useSyncExternalStore } from "react";
+import { BrandLogo } from "@/components/brand-logo";
 
 const noSubscribe = () => () => {};
-import { Wordmark } from "@/components/wordmark";
-import { BrandIcon } from "@/components/brand-icon";
 import {
   type Locale,
   t,
@@ -23,10 +22,11 @@ import {
 } from "@/lib/i18n";
 
 const NAV_KEYS: [string, string][] = [
+  ["nav.projects", "/projects"],
   ["nav.properties", "/properties"],
   ["nav.areas", "/areas"],
   ["nav.developers", "/developers"],
-  ["nav.explore", "/explore"],
+  ["nav.map", "/projects?view=map"],
   ["nav.newLaunches", "/new-launches"],
 ];
 
@@ -36,8 +36,12 @@ const ADMIN_TABS: { href: string; en: string; ar: string }[] = [
   { href: "/inventory", en: "Inventory", ar: "الإنفنتوري" },
 ];
 
+const LEAD = "cubic-bezier(.2,.9,.3,1)";
+const TRAIL = "cubic-bezier(.7,0,.3,1)";
+
 export function SiteHeader() {
   const pathname = usePathname() || "/";
+  const mapView = useSearchParams().get("view") === "map";
   const locale: Locale = localeFromPath(pathname);
   const otherLocale: Locale = locale === "ar" ? "en" : "ar";
   const otherLabel = otherLocale === "ar" ? "عربي" : "EN";
@@ -55,54 +59,104 @@ export function SiteHeader() {
     () => false,
   );
 
+  // The white pill behind the current tab. It is moved by hand (no state):
+  // the edge facing the new tab runs ahead and the other edge is dragged
+  // after it, so the pill stretches and then gathers on the new tab.
+  const navRef = useRef<HTMLElement>(null);
+  const pillRef = useRef<HTMLSpanElement>(null);
+  const lastLeft = useRef<number | null>(null);
+  const place = useCallback((animate: boolean) => {
+    const nav = navRef.current;
+    const pill = pillRef.current;
+    if (!nav || !pill) return;
+    const on = nav.querySelector<HTMLElement>('[aria-current="page"]');
+    if (!on) {
+      pill.style.opacity = "0";
+      lastLeft.current = null;
+      return;
+    }
+    const left = on.offsetLeft;
+    const right = nav.clientWidth - left - on.offsetWidth;
+    const from = lastLeft.current;
+    const forward = from == null || left >= from;
+    pill.style.transition =
+      !animate || from == null
+        ? "opacity .3s"
+        : `left ${forward ? ".7s" : ".32s"} ${forward ? TRAIL : LEAD}, right ${
+            forward ? ".32s" : ".7s"
+          } ${forward ? LEAD : TRAIL}, opacity .3s`;
+    pill.style.left = `${left}px`;
+    pill.style.right = `${right}px`;
+    pill.style.opacity = "1";
+    lastLeft.current = left;
+  }, []);
+  useLayoutEffect(() => place(true));
+  useEffect(() => {
+    const again = () => place(false);
+    window.addEventListener("resize", again);
+    document.fonts?.ready.then(again);
+    return () => window.removeEventListener("resize", again);
+  }, [place]);
+
+
+  const bare = pathname.replace(/^\/ar(?=\/|$)/, "") || "/";
+  const tab =
+    "relative z-10 whitespace-nowrap rounded-full px-[14px] py-[8px] transition-colors duration-300";
+
   return (
-    <header className="sticky top-0 z-50 border-b border-data bg-paper">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <Link
-          href={localizedPath("/", locale)}
-          className="flex items-center gap-2"
-        >
-          <BrandIcon className="h-[19px] w-auto" />
-          <Wordmark className="text-[18px]" />
+    <header className="sticky top-0 z-50 px-3 pt-3 sm:px-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-full border border-white/90 bg-white/80 py-2 pe-2 ps-4 shadow-[0_10px_36px_rgba(20,20,20,0.14)] backdrop-blur-2xl backdrop-saturate-150">
+        <Link href={localizedPath("/", locale)} aria-label="DealFinder">
+          <BrandLogo />
         </Link>
 
-        <nav className="hidden items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.09em] text-slate md:flex">
-          {NAV_KEYS.map(([key, href]) => (
-            <Link
-              key={href}
-              href={localizedPath(href, locale)}
-              className="transition hover:text-ink"
-            >
-              {t(key, locale)}
-            </Link>
-          ))}
-          {isAdmin &&
-            ADMIN_TABS.map((tab) => (
+        <nav
+          ref={navRef}
+          className="relative hidden gap-1 rounded-full bg-[#141414]/[0.08] p-[5px] text-[13px] font-bold md:flex"
+        >
+          <span
+            ref={pillRef}
+            aria-hidden
+            className="absolute bottom-[5px] top-[5px] rounded-full bg-white opacity-0 shadow-[0_2px_10px_rgba(20,20,20,0.16)]"
+          />
+          {NAV_KEYS.map(([key, href]) => {
+            // Projects and Map share one page; ?view=map tells them apart.
+            const [path, query] = href.split("?");
+            const on = (bare === path || bare.startsWith(path + "/")) && (path !== "/projects" || mapView === !!query);
+            return (
               <Link
-                key={tab.href}
-                href={tab.href}
-                className="border-l border-data pl-8 text-ink transition hover:text-slate"
+                key={href}
+                href={localizedPath(href, locale)}
+                aria-current={on ? "page" : undefined}
+                className={`${tab} ${on ? "text-[#141414]" : "text-[#6B6B6B] hover:text-[#141414]"}`}
               >
-                {locale === "ar" ? tab.ar : tab.en}
+                {t(key, locale)}
               </Link>
-            ))}
+            );
+          })}
+          {isAdmin &&
+            ADMIN_TABS.map((item) => {
+              const on = bare.startsWith(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={on ? "page" : undefined}
+                  className={`${tab} ${on ? "text-[#141414]" : "text-[#0B7A4B] hover:text-[#141414]"}`}
+                >
+                  {locale === "ar" ? item.ar : item.en}
+                </Link>
+              );
+            })}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <Link
-            href={switchHref}
-            className="border border-data px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-slate transition hover:border-ink hover:text-ink"
-            aria-label={`Switch to ${otherLocale}`}
-          >
-            {otherLabel}
-          </Link>
-          <Link
-            href={localizedPath("/properties", locale)}
-            className="border border-ink bg-ink px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.07em] text-paper transition hover:bg-paper hover:text-ink"
-          >
-            {locale === "ar" ? "تصفّح" : "Browse"}
-          </Link>
-        </div>
+        <Link
+          href={switchHref}
+          className="flex h-10 items-center rounded-full border border-[#141414]/20 px-[16px] text-[13px] font-bold text-[#141414] transition hover:bg-[#141414] hover:text-white"
+          aria-label={`Switch to ${otherLocale}`}
+        >
+          {otherLabel}
+        </Link>
       </div>
     </header>
   );

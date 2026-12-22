@@ -138,10 +138,10 @@ export function LeafletMap({
     <div className="relative">
       <div
         ref={containerRef}
-        className="h-[600px] w-full border border-ink bg-data sm:h-[680px]"
+        className="h-[600px] w-full border border-data bg-data sm:h-[680px]"
         aria-label="Map of Egyptian real-estate compounds"
       />
-      <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.1em] text-taupe">
+      <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.1em] text-slate">
         {tx.summary(markers.length)}
       </p>
       <style>{`

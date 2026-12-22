@@ -2,10 +2,10 @@
 
 /* Brand palette — light layout (paper background, ink text) */
 @theme {
-  --color-ink: #000000;
+  --color-ink: #141414;
   --color-paper: #ffffff;
-  --color-slate: #474747;
-  --color-data: #d9d9d9;
+  --color-slate: #6b6b6b;
+  --color-data: #e3e3e0;
   --color-taupe: #6f5e57;
 
   --font-sans: var(--font-magnetik), "Inter", "Helvetica Neue", Arial,
@@ -15,12 +15,48 @@
 html,
 body {
   background: #ffffff;
-  color: #000000;
+  color: #141414;
 }
 
 body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+/* ---- Scrollbar — ink thumb on the mist page ---- */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #141414 #f5f5f3;
+}
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f3;
+}
+::-webkit-scrollbar-thumb {
+  background: #141414;
+  border: 3px solid #f5f5f3;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
+
+/* ---- Select — our own arrow, with room around it ---- */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%23141414' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 12px;
+  padding-inline-end: 42px !important;
+  cursor: pointer;
+}
+[dir="rtl"] select {
+  background-position: left 18px center;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -87,4 +123,41 @@ body {
   .smart-cta-anim-up,
   .smart-cta-anim-right,
   .smart-cta-anim-left { animation: none; }
+}
+
+/* ---- DealFinder shapes — soft corners on every page. Sits in the components
+ * layer, so any rounded-* utility on an element still wins. ---- */
+@layer components {
+  main :where(input, select, textarea) {
+    border-radius: 12px;
+  }
+  main :where(.border) {
+    border-radius: 14px;
+  }
+  /* Buttons, links and tags with an outline are pills. */
+  main :where(a, button, span):where(.border):where(.uppercase) {
+    border-radius: 999px;
+  }
+  /* Cards: keep the picture inside the rounded corners. */
+  main :where(.border):where(.group) {
+    overflow: hidden;
+  }
+}
+
+/* ---- Live dot and the moving row of units (home, footer) ---- */
+@keyframes df-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(25, 195, 125, 0.65); }
+  100% { box-shadow: 0 0 0 14px rgba(25, 195, 125, 0); }
+}
+.df-pulse { animation: df-pulse 1.4s ease-out infinite; }
+@keyframes df-marquee { to { transform: translateX(-50%); } }
+@keyframes df-marquee-rtl { to { transform: translateX(50%); } }
+.df-marquee { animation: df-marquee 70s linear infinite; }
+[dir="rtl"] .df-marquee { animation-name: df-marquee-rtl; }
+.df-marquee:hover { animation-play-state: paused; }
+.df-lift { transition: transform 0.2s, box-shadow 0.2s; }
+.df-lift:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(20, 20, 20, 0.14); }
+@media (prefers-reduced-motion: reduce) {
+  .df-pulse, .df-marquee { animation: none; }
+  .df-lift:hover { transform: none; }
 }

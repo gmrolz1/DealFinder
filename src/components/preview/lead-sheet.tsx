@@ -27,8 +27,8 @@ export function LeadSheetTrigger({
     "py-2 px-3 text-[11px] font-bold uppercase tracking-[0.06em] transition";
   const variantCls =
     variant === "primary"
-      ? "bg-ink text-paper hover:bg-paper hover:text-ink border border-ink"
-      : "bg-paper text-ink border border-ink hover:bg-ink hover:text-paper";
+      ? "bg-ink text-paper hover:bg-paper hover:text-ink border border-data"
+      : "bg-paper text-ink border border-data hover:bg-ink hover:text-paper";
 
   return (
     <>
@@ -109,13 +109,13 @@ function LeadSheet({
       aria-modal="true"
     >
       <div
-        className="w-full max-w-md border border-ink bg-paper shadow-2xl"
+        className="w-full max-w-md border border-data bg-paper shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
         <div className="flex items-start justify-between border-b border-data p-4">
           <div className="min-w-0">
-            <p className="text-[10px] font-bold uppercase tracking-[0.1em] text-taupe">
+            <p className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate">
               Callback in 30 minutes
             </p>
             <h3 className="mt-1 truncate text-[17px] font-extrabold uppercase tracking-tight text-ink">
@@ -160,7 +160,7 @@ function LeadSheet({
             <button
               type="submit"
               disabled={status === "submitting"}
-              className="w-full border border-ink bg-ink py-3 text-[12px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink disabled:opacity-50"
+              className="w-full border border-data bg-ink py-3 text-[12px] font-bold uppercase tracking-[0.08em] text-paper transition hover:bg-paper hover:text-ink disabled:opacity-50"
             >
               {status === "submitting" ? "Sending…" : "Get my callback"}
             </button>
@@ -184,7 +184,7 @@ function LeadSheet({
             <button
               type="button"
               onClick={onClose}
-              className="mt-4 border border-ink bg-ink px-6 py-2 text-[11px] font-bold uppercase tracking-[0.06em] text-paper transition hover:bg-paper hover:text-ink"
+              className="mt-4 border border-data bg-ink px-6 py-2 text-[11px] font-bold uppercase tracking-[0.06em] text-paper transition hover:bg-paper hover:text-ink"
             >
               Close
             </button>

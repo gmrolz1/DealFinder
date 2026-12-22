@@ -47,14 +47,14 @@ export default async function PropertiesPage({
   const types = getPropertyTypes();
 
   const field =
-    "border border-data bg-paper px-3.5 py-2 text-[12px] text-ink outline-none focus:border-ink";
+    "h-11 shrink-0 rounded-full border border-data bg-paper px-4 text-[13px] text-ink outline-none focus:border-ink";
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <h1 className="text-[32px] font-extrabold uppercase tracking-tight text-ink sm:text-[44px]">
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <h1 className="text-[34px] font-black tracking-[-0.03em] text-ink sm:text-[48px]">
         Properties
       </h1>
-      <p className="mt-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-taupe">
+      <p className="mt-1.5 text-[15px] text-slate">
         {formatNumber(total)} primary {total === 1 ? "home" : "homes"}{" "}
         available
       </p>
@@ -118,19 +118,19 @@ export default async function PropertiesPage({
             </option>
           ))}
         </select>
-        <button className="shrink-0 border border-ink bg-ink px-5 py-2 text-[11px] font-bold uppercase tracking-[0.07em] text-paper transition hover:bg-paper hover:text-ink">
+        <button className="shrink-0 rounded-full bg-ink px-6 py-2 text-[13px] font-bold text-paper transition hover:bg-[#333]">
           Apply
         </button>
         <Link
           href="/properties"
-          className="shrink-0 px-3 py-2 text-[11px] font-semibold uppercase tracking-[0.07em] text-slate transition hover:text-ink"
+          className="shrink-0 px-3 py-2 text-[13px] font-semibold text-slate transition hover:text-ink"
         >
           Reset
         </Link>
       </form>
 
       {results.length === 0 ? (
-        <div className="mt-12 border border-data py-16 text-center text-[12px] font-semibold uppercase tracking-[0.08em] text-slate">
+        <div className="mt-12 rounded-[18px] border border-data bg-paper py-16 text-center text-[14px] font-semibold text-slate">
           No properties match these filters
         </div>
       ) : (
@@ -146,27 +146,27 @@ export default async function PropertiesPage({
           {page > 1 ? (
             <Link
               href={qs(sp, { page: String(page - 1) })}
-              className="border border-ink px-5 py-2 text-[11px] font-bold uppercase tracking-[0.07em] text-ink transition hover:bg-ink hover:text-paper"
+              className="rounded-full border border-data bg-paper px-6 py-2.5 text-[13px] font-bold text-ink transition hover:bg-ink hover:text-paper"
             >
               Prev
             </Link>
           ) : (
-            <span className="border border-data px-5 py-2 text-[11px] font-bold uppercase tracking-[0.07em] text-data">
+            <span className="rounded-full border border-data px-6 py-2.5 text-[13px] font-bold text-data">
               Prev
             </span>
           )}
-          <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-slate">
+          <span className="text-[13px] font-semibold text-slate">
             {page} / {formatNumber(pages)}
           </span>
           {page < pages ? (
             <Link
               href={qs(sp, { page: String(page + 1) })}
-              className="border border-ink px-5 py-2 text-[11px] font-bold uppercase tracking-[0.07em] text-ink transition hover:bg-ink hover:text-paper"
+              className="rounded-full border border-data bg-paper px-6 py-2.5 text-[13px] font-bold text-ink transition hover:bg-ink hover:text-paper"
             >
               Next
             </Link>
           ) : (
-            <span className="border border-data px-5 py-2 text-[11px] font-bold uppercase tracking-[0.07em] text-data">
+            <span className="rounded-full border border-data px-6 py-2.5 text-[13px] font-bold text-data">
               Next
             </span>
           )}

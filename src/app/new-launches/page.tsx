@@ -7,11 +7,11 @@ export default function NewLaunchesPage() {
   const units = getNewLaunchUnits(48);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <h1 className="text-[32px] font-extrabold uppercase tracking-tight text-ink sm:text-[44px]">
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <h1 className="text-[34px] font-black tracking-[-0.03em] text-ink sm:text-[48px]">
         New Launches
       </h1>
-      <p className="mt-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-taupe">
+      <p className="mt-1.5 text-[15px] text-slate">
         The latest primary releases from developers across Egypt
       </p>
 
